@@ -1,0 +1,2544 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Evaluasi Interview Akhir 2027</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"Segoe UI"', 'Roboto', 'sans-serif']
+                    },
+                    colors: {
+                        apple: {
+                            blue: '#007AFF',
+                            blueHover: '#0056b3'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes blob {
+            0% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0px, 0px) scale(1); }
+        }
+        .animate-blob { animation: blob 10s infinite alternate; }
+        .animation-delay-2000 { animation-delay: 2s; }
+        .animation-delay-4000 { animation-delay: 4s; }
+
+        @keyframes cardReveal {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-card-reveal { animation: cardReveal 0.28s ease-out forwards; }
+
+        textarea::-webkit-scrollbar,
+        .custom-scroll::-webkit-scrollbar { width: 6px; }
+        textarea::-webkit-scrollbar-track,
+        .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+        textarea::-webkit-scrollbar-thumb,
+        .custom-scroll::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.18); border-radius: 10px; }
+
+        input[type=number]::-webkit-inner-spin-button,
+        input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+        input[type=number] { -moz-appearance: textfield; }
+
+        .bg-checkerboard {
+            background-image: linear-gradient(45deg, rgba(0,0,0,0.04) 25%, transparent 25%),
+                              linear-gradient(-45deg, rgba(0,0,0,0.04) 25%, transparent 25%),
+                              linear-gradient(45deg, transparent 75%, rgba(0,0,0,0.04) 75%),
+                              linear-gradient(-45deg, transparent 75%, rgba(0,0,0,0.04) 75%);
+            background-size: 16px 16px;
+            background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+        }
+
+        .score-pill-group {
+            position: relative;
+            display: inline-grid;
+            grid-template-columns: repeat(6, 2rem);
+            background: rgba(15, 23, 42, 0.045);
+            padding: 0.25rem;
+            border-radius: 0.85rem;
+            border: 1px solid rgba(255, 255, 255, 0.65);
+            box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.06);
+            user-select: none;
+        }
+        .score-pill-thumb {
+            position: absolute;
+            top: 0.25rem;
+            left: 0.25rem;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 0.65rem;
+            background: #007AFF;
+            box-shadow: 0 2px 8px rgba(0, 122, 255, 0.35), 0 1px 2px rgba(0, 0, 0, 0.12);
+            transition: transform 0.28s cubic-bezier(0.32, 0.72, 0, 1), background-color 0.22s ease, opacity 0.18s ease;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .score-pill-group.has-selection .score-pill-thumb { opacity: 1; }
+        .score-pill-group.is-zero .score-pill-thumb {
+            background: #475569;
+            box-shadow: 0 2px 8px rgba(71, 85, 105, 0.35);
+        }
+        .score-pill-group label { position: relative; z-index: 2; cursor: pointer; margin: 0; }
+        .score-pill-group label span {
+            width: 2rem; height: 2rem;
+            display: flex; align-items: center; justify-content: center;
+            border-radius: 0.65rem;
+            font-size: 13px; font-weight: 600; color: #475569;
+            transition: color 0.2s ease, background-color 0.15s ease;
+        }
+        .score-pill-group label:hover input:not(:checked) + span {
+            background-color: rgba(255, 255, 255, 0.55);
+            color: #0f172a;
+        }
+        .score-pill-group label input:checked + span { color: #ffffff; font-weight: 700; }
+    </style>
+</head>
+<body class="text-slate-800 font-sans antialiased min-h-screen relative selection:bg-apple-blue selection:text-white">
+
+    <!-- Latar Belakang Liquid Mesh Gradient -->
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none bg-[#f2f2f7]">
+        <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-blue-300/40 mix-blend-multiply filter blur-[80px] animate-blob"></div>
+        <div class="absolute top-[20%] right-[-10%] w-[40vw] h-[40vw] rounded-full bg-indigo-300/40 mix-blend-multiply filter blur-[80px] animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-[-20%] left-[20%] w-[60vw] h-[60vw] rounded-full bg-emerald-300/35 mix-blend-multiply filter blur-[80px] animate-blob animation-delay-4000"></div>
+    </div>
+
+    <div class="max-w-3xl mx-auto p-4 md:p-8 relative z-10">
+
+        <!-- Header Form -->
+        <div class="text-center mb-8 mt-6 bg-white/35 backdrop-blur-2xl border border-white/60 shadow-[0_8px_32px_rgba(0,0,0,0.05)] rounded-[2.5rem] p-8">
+            <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-indigo-700 bg-indigo-500/10 border border-indigo-200/70 px-3 py-1 rounded-full mb-3">
+                Tahap Seleksi Lanjutan · Panel Interview
+            </span>
+            <h1 class="text-3xl md:text-4xl font-bold text-slate-900 mb-2 tracking-tight">Form Evaluasi Interview Akhir</h1>
+            <p class="text-[15px] font-semibold text-apple-blue mb-1">Grup Rekrutmen, Manajemen Karir & Kinerja</p>
+            <p class="text-[14px] text-slate-500">Divisi Human Capital</p>
+        </div>
+
+        <form id="evaluasiAkhirForm" class="space-y-6">
+
+            <!-- Baris Nomor Referensi -->
+            <div class="flex flex-wrap justify-between items-center gap-2 mb-1">
+                <div id="badge_ref_awal_header" class="hidden bg-emerald-500/15 backdrop-blur-xl px-4 py-2 rounded-2xl border border-emerald-300/60 flex items-center gap-2">
+                    <span class="text-[12px] font-semibold text-emerald-800">Ref. Interview Awal:</span>
+                    <span id="label_ref_awal_header" class="text-[12px] font-mono font-bold text-emerald-900">-</span>
+                </div>
+                <div class="ml-auto bg-white/45 backdrop-blur-xl px-4 py-2 rounded-2xl border border-white/60 shadow-[0_4px_16px_rgba(0,0,0,0.03)] flex items-center gap-3">
+                    <label for="id_wawancara_akhir" class="text-[13px] font-medium text-slate-500">No. Ref Akhir:</label>
+                    <input type="text" id="id_wawancara_akhir" name="id_wawancara_akhir" readonly
+                        class="bg-transparent text-slate-800 font-mono font-bold text-center w-36 outline-none cursor-not-allowed" value="Memuat...">
+                </div>
+            </div>
+
+            <!-- ===================================================================== -->
+            <!-- BAGIAN 1: DATA DIRI KANDIDAT (2 MODE: DASHBOARD PROFIL vs FORM BAKU)  -->
+            <!-- ===================================================================== -->
+            <div class="bg-white/45 backdrop-blur-2xl rounded-[2rem] shadow-[0_8px_32px_rgba(0,0,0,0.04)] border border-white/70 p-6 md:p-8 relative z-30 space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h2 class="text-[17px] font-bold text-slate-800 tracking-tight flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-full bg-white/60 shadow-sm flex items-center justify-center text-apple-blue">1</span>
+                        Data Diri Kandidat
+                    </h2>
+
+                    <!-- Toggle 2 Opsi Sumber Data Diri -->
+                    <div class="inline-flex bg-slate-900/[0.06] p-1 rounded-2xl border border-white/70 w-full sm:w-auto">
+                        <button type="button" id="btnModeEksisting" onclick="setModeDataDiri('eksisting')"
+                            class="flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-[12px] font-bold bg-white text-apple-blue shadow-sm transition-all cursor-pointer">
+                            1. Tarik Data Kandidat
+                        </button>
+                        <button type="button" id="btnModeBaru" onclick="setModeDataDiri('baru')"
+                            class="flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-[12px] font-semibold text-slate-600 hover:text-slate-900 transition-all cursor-pointer">
+                            2. Isi Manual
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hidden Inputs Utama Biodata & Program (Disinkronkan oleh kedua mode) -->
+                <input type="hidden" id="sumber_data_kandidat" name="sumber_data_kandidat" value="eksisting">
+                <input type="hidden" id="ref_interview_awal" name="ref_interview_awal" value="">
+                <input type="hidden" id="nama_program" name="nama_program" value="">
+                <input type="hidden" id="posisi_lamaran" name="posisi_lamaran" value="">
+                <input type="hidden" id="status_kerja" name="status_kerja" value="">
+                <input type="hidden" id="nik" name="nik" value="">
+                <input type="hidden" id="nama" name="nama" value="">
+                <input type="hidden" id="jenis_kelamin" name="jenis_kelamin" value="">
+                <input type="hidden" id="tanggal_lahir" name="tanggal_lahir" value="">
+                <input type="hidden" id="usia" name="usia" value="">
+                <input type="hidden" id="domisili" name="domisili" value="">
+                <input type="hidden" id="no_hp" name="no_hp" value="">
+                <input type="hidden" id="tinggi_badan" name="tinggi_badan" value="">
+                <input type="hidden" id="berat_badan" name="berat_badan" value="">
+                <input type="hidden" id="status_tinggi" name="status_tinggi" value="">
+                <input type="hidden" id="imt_nilai" name="imt_nilai" value="">
+                <input type="hidden" id="imt_status" name="imt_status" value="">
+                <input type="hidden" id="pendidikan" name="pendidikan" value="">
+                <input type="hidden" id="institusi" name="institusi" value="">
+                <input type="hidden" id="jurusan" name="jurusan" value="">
+                <input type="hidden" id="existing_link_foto" name="existing_link_foto" value="">
+                <input type="hidden" id="existing_link_ktp" name="existing_link_ktp" value="">
+
+                <!-- =============================================================== -->
+                <!-- OPSI 1: TARIK DATA KANDIDAT (TAMPILAN DASHBOARD PROFIL)         -->
+                <!-- =============================================================== -->
+                <div id="panelDataEksisting" class="space-y-4">
+                    <div class="relative" id="dropdownKandidatWrapper">
+                        <div class="flex items-center justify-between mb-2 ml-1 mr-1">
+                            <label for="searchDropdownKandidat" class="text-[13px] font-semibold text-slate-700">
+                                Pilih Kandidat (Database Interview Awal) <span class="text-rose-500">*</span>
+                            </label>
+                            <button type="button" onclick="muatSemuaKandidatDropdown(true)"
+                                class="inline-flex items-center gap-1 text-[11px] font-semibold text-apple-blue hover:underline cursor-pointer">
+                                <span>↻ Segarkan Daftar</span>
+                            </button>
+                        </div>
+
+                        <div class="relative">
+                            <input type="text" id="searchDropdownKandidat" autocomplete="off"
+                                onfocus="bukaDropdownKandidat()"
+                                oninput="filterDropdownKandidat()"
+                                placeholder="Cari Nama / NIK / No. Ref Interview Awal kandidat..."
+                                class="w-full pl-11 pr-20 py-3.5 rounded-2xl border border-white/80 bg-white/75 backdrop-blur-md focus:bg-white focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] font-medium text-slate-900 placeholder-slate-400 shadow-sm">
+                            <svg class="w-5 h-5 text-apple-blue absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                            <div class="absolute right-3 top-1/2 -translate-y-1/2 flex items-center gap-1">
+                                <button type="button" id="btnClearPilihanKandidat" onclick="resetPilihanKandidat()" title="Ganti Kandidat"
+                                    class="hidden w-7 h-7 rounded-full bg-slate-200/80 hover:bg-rose-500 text-slate-600 hover:text-white text-[13px] font-bold flex items-center justify-center transition-colors">
+                                    ×
+                                </button>
+                                <button type="button" onclick="toggleDropdownKandidat()" title="Buka/Tutup Daftar"
+                                    class="w-7 h-7 rounded-full hover:bg-slate-200/60 text-slate-500 flex items-center justify-center transition-colors">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- LIST DROPDOWN KANDIDAT -->
+                        <div id="dropdownListKandidat"
+                            class="hidden absolute left-0 right-0 mt-2 bg-white/95 backdrop-blur-2xl border border-slate-200/90 rounded-2xl shadow-[0_20px_50px_rgba(15,23,42,0.16)] max-h-72 overflow-y-auto custom-scroll divide-y divide-slate-100 z-40">
+                        </div>
+                    </div>
+
+                    <!-- PLACEHOLDER SEBELUM KANDIDAT DIPILIH -->
+                    <div id="placeholderBelumPilihKandidat" class="rounded-2xl border border-dashed border-slate-300/90 bg-white/35 p-5 text-center">
+                        <p class="text-[13px] font-semibold text-slate-700">Belum ada kandidat yang dipilih</p>
+                        <p class="text-[11px] text-slate-500 mt-1">Pilih nama kandidat di atas untuk menampilkan Dashboard Profil Kandidat, atau klik <b>"2. Isi Manual"</b> untuk input biodata baru.</p>
+                    </div>
+
+                    <!-- TAMPILAN DASHBOARD PROFIL KANDIDAT -->
+                    <div id="cardBiodataAutoGenerated" class="hidden rounded-3xl bg-white/80 backdrop-blur-xl border border-white shadow-md overflow-hidden animate-card-reveal">
+                        <!-- Top Banner Dashboard Profil -->
+                        <div class="px-5 py-5 bg-gradient-to-r from-slate-900 via-slate-800 to-indigo-950 text-white">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <div class="flex items-center gap-4 min-w-0">
+                                    <!-- Avatar / Pas Foto Kandidat -->
+                                    <div class="w-16 h-16 rounded-2xl bg-white/15 border border-white/25 flex items-center justify-center overflow-hidden shrink-0 shadow-inner">
+                                        <img id="disp_avatar_img" src="" alt="Foto" class="hidden w-full h-full object-cover">
+                                        <span id="disp_avatar_initials" class="text-xl font-bold tracking-wider text-white">KD</span>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                                            <span id="disp_ref_awal" class="text-[10px] font-mono font-bold bg-white/15 border border-white/25 px-2.5 py-0.5 rounded-full">-</span>
+                                            <span id="disp_rekom_awal" class="text-[10px] font-bold bg-emerald-500/25 border border-emerald-300/40 text-emerald-200 px-2.5 py-0.5 rounded-full">-</span>
+                                        </div>
+                                        <h3 id="disp_nama" class="text-[19px] font-bold tracking-tight truncate">-</h3>
+                                        <p id="disp_nik" class="text-[12px] font-mono text-slate-300">NIK: -</p>
+                                    </div>
+                                </div>
+
+                                <!-- Quick Action Links (WhatsApp, Pas Foto, KTP) -->
+                                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                                    <a id="disp_btn_wa" href="#" target="_blank"
+                                        class="hidden px-3 py-1.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/35 border border-emerald-400/40 text-[11px] font-semibold text-emerald-100 transition-colors">
+                                        💬 WhatsApp ↗
+                                    </a>
+                                    <a id="disp_link_foto" href="#" target="_blank"
+                                        class="hidden px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-[11px] font-semibold text-white transition-colors">
+                                        🖼️ Pas Foto ↗
+                                    </a>
+                                    <a id="disp_link_ktp" href="#" target="_blank"
+                                        class="hidden px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-[11px] font-semibold text-white transition-colors">
+                                        🪪 Foto KTP ↗
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- 4 Metric Highlights Bar ala Dashboard -->
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-4 pt-4 border-t border-white/15 text-[12px]">
+                                <div class="bg-white/[0.07] rounded-xl px-3 py-2">
+                                    <span class="block text-[10px] uppercase tracking-wider text-slate-400">Posisi Lamaran</span>
+                                    <span id="disp_metric_posisi" class="block font-bold text-white truncate mt-0.5">-</span>
+                                </div>
+                                <div class="bg-white/[0.07] rounded-xl px-3 py-2">
+                                    <span class="block text-[10px] uppercase tracking-wider text-slate-400">Skema Kerja</span>
+                                    <span id="disp_metric_skema" class="block font-bold text-sky-300 truncate mt-0.5">-</span>
+                                </div>
+                                <div class="bg-white/[0.07] rounded-xl px-3 py-2">
+                                    <span class="block text-[10px] uppercase tracking-wider text-slate-400">Usia & Gender</span>
+                                    <span id="disp_metric_usia" class="block font-bold text-white truncate mt-0.5">-</span>
+                                </div>
+                                <div class="bg-white/[0.07] rounded-xl px-3 py-2">
+                                    <span class="block text-[10px] uppercase tracking-wider text-slate-400">Postur / IMT</span>
+                                    <span id="disp_metric_imt" class="block font-bold text-emerald-300 truncate mt-0.5">-</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Detail Profil Terstruktur -->
+                        <div class="p-5 grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-[13px]">
+                            <div class="bg-slate-50/90 rounded-2xl p-3.5 border border-slate-200/70">
+                                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Program Rekrutmen</span>
+                                <span id="disp_program" class="block font-bold text-slate-900 mt-0.5">-</span>
+                            </div>
+
+                            <div class="bg-slate-50/90 rounded-2xl p-3.5 border border-slate-200/70">
+                                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Pendidikan & Institusi</span>
+                                <span id="disp_pendidikan_jurusan" class="block font-bold text-slate-900 mt-0.5">-</span>
+                                <span id="disp_institusi" class="block text-[12px] text-slate-600 mt-0.5">-</span>
+                            </div>
+
+                            <div class="bg-slate-50/90 rounded-2xl p-3.5 border border-slate-200/70">
+                                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Domisili & Tanggal Lahir</span>
+                                <span id="disp_domisili" class="block font-semibold text-slate-900 mt-0.5">-</span>
+                                <span id="disp_tgl_lahir" class="block text-[11px] text-slate-500 mt-0.5">-</span>
+                            </div>
+
+                            <div class="bg-slate-50/90 rounded-2xl p-3.5 border border-slate-200/70">
+                                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Kontak & Detail Fisik</span>
+                                <span id="disp_no_hp" class="block font-mono font-semibold text-slate-900 mt-0.5">-</span>
+                                <span id="disp_postur" class="block text-[11px] text-slate-600 mt-0.5">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- =============================================================== -->
+                <!-- OPSI 2: ISI MANUAL (FORMAT BAKU IDENTIK FORM INTERVIEW AWAL)    -->
+                <!-- =============================================================== -->
+                <div id="panelDataBaru" class="hidden space-y-5 animate-card-reveal">
+                    <div class="rounded-2xl bg-indigo-500/[0.07] border border-indigo-200/70 px-4 py-2.5 text-[12px] text-indigo-900">
+                        Mode <b>Isi Manual</b> aktif — format isian baku mengikuti standar Form Interview Awal.
+                    </div>
+
+                    <!-- A. Informasi Program & Posisi -->
+                    <div>
+                        <label for="baru_nama_program" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Nama Program Rekrutmen <span class="text-rose-500">*</span></label>
+                        <input type="text" id="baru_nama_program" placeholder="Contoh: Staff Hiring Program (SHP) 2027"
+                            oninput="syncDataBaruKeHidden()"
+                            class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label for="baru_posisi_lamaran" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Posisi Lamaran <span class="text-rose-500">*</span></label>
+                            <input type="text" id="baru_posisi_lamaran" placeholder="Contoh: Account Officer / IT"
+                                oninput="syncDataBaruKeHidden()"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                        </div>
+                        <div>
+                            <label for="baru_status_kerja" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Status Hubungan Kerja <span class="text-rose-500">*</span></label>
+                            <select id="baru_status_kerja" onchange="syncDataBaruKeHidden()"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] cursor-pointer">
+                                <option value="">-- Pilih Status --</option>
+                                <option value="Tetap">Karyawan Tetap (PKWTT)</option>
+                                <option value="Kontrak">Karyawan Kontrak (PKWT)</option>
+                                <option value="Abdi bjb">Abdi bjb</option>
+                                <option value="Maganghub">Maganghub</option>
+                                <option value="Outsourcing">Outsourcing</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- B. NIK 16 Digit dengan Counter -->
+                    <div>
+                        <label for="baru_nik" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">NIK (Nomor Induk Kependudukan) <span class="text-rose-500">*</span></label>
+                        <div class="relative">
+                            <input type="text" id="baru_nik" inputmode="numeric" maxlength="16" placeholder="16 digit NIK sesuai e-KTP..."
+                                oninput="this.value=this.value.replace(/\D/g,'').slice(0,16); updateBaruNikCounter(); syncDataBaruKeHidden()"
+                                class="w-full pl-4 pr-16 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all font-mono text-[15px] tracking-wide placeholder-slate-400 placeholder:font-sans">
+                            <span id="baru_nik_counter" class="absolute right-4 top-1/2 -translate-y-1/2 text-[11px] font-mono font-semibold text-slate-400 pointer-events-none">0/16</span>
+                        </div>
+                    </div>
+
+                    <!-- C. Nama Lengkap Sesuai KTP -->
+                    <div>
+                        <label for="baru_nama" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Nama Lengkap Sesuai KTP <span class="text-rose-500">*</span></label>
+                        <input type="text" id="baru_nama" placeholder="Ketik nama lengkap..."
+                            oninput="syncDataBaruKeHidden()"
+                            class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                    </div>
+
+                    <!-- D. Jenis Kelamin & Tanggal Lahir (2 Kolom) -->
+                    <div class="grid grid-cols-2 gap-5">
+                        <div>
+                            <label for="baru_jenis_kelamin" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Jenis Kelamin <span class="text-rose-500">*</span></label>
+                            <select id="baru_jenis_kelamin" onchange="syncDataBaruKeHidden()"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] cursor-pointer">
+                                <option value="">-- Pilih --</option>
+                                <option value="Pria">Pria</option>
+                                <option value="Wanita">Wanita</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="baru_tanggal_lahir" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Tgl Lahir <span class="text-rose-500">*</span></label>
+                            <input type="date" id="baru_tanggal_lahir" onchange="syncDataBaruKeHidden()"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px]">
+                        </div>
+                    </div>
+
+                    <!-- E. Usia Otomatis & Domisili (2 Kolom) -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="baru_usia_disp" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Usia</label>
+                            <input type="text" id="baru_usia_disp" readonly placeholder="Otomatis (Tahun & Bulan)"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/40 bg-black/5 text-slate-600 cursor-not-allowed outline-none font-medium text-[15px]">
+                        </div>
+                        <div>
+                            <label for="baru_domisili" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Domisili <span class="text-rose-500">*</span></label>
+                            <input type="text" id="baru_domisili" placeholder="Cth: Bandung"
+                                oninput="syncDataBaruKeHidden()"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                        </div>
+                    </div>
+
+                    <!-- F. No. HP / WhatsApp Aktif -->
+                    <div>
+                        <label for="baru_no_hp" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">No. HP / WhatsApp Aktif <span class="text-rose-500">*</span></label>
+                        <input type="tel" id="baru_no_hp" inputmode="tel" placeholder="Cth: 081234567890"
+                            oninput="syncDataBaruKeHidden()"
+                            class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                    </div>
+
+                    <!-- G. Tinggi Badan & Berat Badan + Kartu Evaluasi Postur & IMT -->
+                    <div class="space-y-3">
+                        <div class="grid grid-cols-2 gap-5">
+                            <div>
+                                <label for="baru_tinggi_badan" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Tinggi Badan</label>
+                                <div class="relative">
+                                    <input type="number" id="baru_tinggi_badan" min="50" max="250" step="0.1" placeholder="Cth: 170"
+                                        oninput="syncDataBaruKeHidden()"
+                                        class="w-full pl-4 pr-12 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-[13px] font-semibold text-slate-400 pointer-events-none">cm</span>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="baru_berat_badan" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Berat Badan</label>
+                                <div class="relative">
+                                    <input type="number" id="baru_berat_badan" min="20" max="250" step="0.1" placeholder="Cth: 65"
+                                        oninput="syncDataBaruKeHidden()"
+                                        class="w-full pl-4 pr-12 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-[13px] font-semibold text-slate-400 pointer-events-none">kg</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="baru_imt_notif_card" class="hidden rounded-2xl border p-4 backdrop-blur-md transition-all duration-300 shadow-sm">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <div class="flex items-center gap-2">
+                                    <span id="baru_imt_badge_icon" class="w-6 h-6 shrink-0 rounded-full flex items-center justify-center text-[13px] font-bold"></span>
+                                    <span id="baru_imt_status_label" class="text-[14px] font-bold tracking-tight"></span>
+                                </div>
+                                <div class="flex flex-wrap items-center gap-1.5">
+                                    <span id="baru_tinggi_tag" class="hidden text-[11px] font-semibold px-2.5 py-0.5 rounded-full"></span>
+                                    <span id="baru_imt_tag" class="hidden text-[11px] font-semibold px-2.5 py-0.5 rounded-full"></span>
+                                </div>
+                            </div>
+                            <p id="baru_imt_feedback_text" class="text-[12px] leading-relaxed pl-8"></p>
+                        </div>
+                    </div>
+
+                    <!-- H. Pendidikan & Institusi (2 Kolom) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label for="baru_pendidikan" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Pendidikan <span class="text-rose-500">*</span></label>
+                            <select id="baru_pendidikan" onchange="syncDataBaruKeHidden()"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] cursor-pointer">
+                                <option value="">-- Pilih --</option>
+                                <option value="SMA/SMK">SMA / SMK Sederajat</option>
+                                <option value="D3">Diploma 3 (D3)</option>
+                                <option value="S1">Sarjana (S1 / D4)</option>
+                                <option value="S2">Magister (S2)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="baru_institusi" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Institusi <span class="text-rose-500">*</span></label>
+                            <input type="text" id="baru_institusi" placeholder="Cth: Universitas Padjadjaran"
+                                oninput="syncDataBaruKeHidden()"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                        </div>
+                    </div>
+
+                    <!-- I. Jurusan / Program Studi -->
+                    <div>
+                        <label for="baru_jurusan" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Jurusan / Program Studi <span class="text-rose-500">*</span></label>
+                        <input type="text" id="baru_jurusan" placeholder="Cth: Manajemen / Teknik Informatika"
+                            oninput="syncDataBaruKeHidden()"
+                            class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/50 backdrop-blur-md focus:bg-white/80 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px] placeholder-slate-400">
+                    </div>
+
+                    <!-- J. Unggah Pas Foto & Foto KTP -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                        <div>
+                            <label class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Pas Foto Kandidat (Opsional)</label>
+                            <input type="file" id="file_foto_baru" accept="image/*" class="hidden" onchange="handleUploadLampiranBaru('foto', this)">
+                            <div onclick="document.getElementById('file_foto_baru').click()"
+                                class="h-24 rounded-2xl bg-white/60 hover:bg-white/80 border border-dashed border-slate-300 flex items-center justify-center cursor-pointer overflow-hidden px-3 text-center transition-colors">
+                                <span id="label_foto_baru" class="text-[12px] text-slate-500">📷 Klik untuk pilih Pas Foto</span>
+                                <img id="preview_foto_baru" src="" class="hidden max-h-20 rounded-lg object-contain">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Foto KTP Kandidat (Opsional)</label>
+                            <input type="file" id="file_ktp_baru" accept="image/*" class="hidden" onchange="handleUploadLampiranBaru('ktp', this)">
+                            <div onclick="document.getElementById('file_ktp_baru').click()"
+                                class="h-24 rounded-2xl bg-white/60 hover:bg-white/80 border border-dashed border-slate-300 flex items-center justify-center cursor-pointer overflow-hidden px-3 text-center transition-colors">
+                                <span id="label_ktp_baru" class="text-[12px] text-slate-500">🪪 Klik untuk pilih Foto KTP</span>
+                                <img id="preview_ktp_baru" src="" class="hidden max-h-20 rounded-lg object-contain">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================================================================== -->
+            <!-- BAGIAN 2: PENILAIAN INTERVIEW AKHIR                                   -->
+            <!-- ===================================================================== -->
+            <div class="bg-white/40 backdrop-blur-2xl rounded-[2rem] shadow-[0_8px_32px_rgba(0,0,0,0.04)] border border-white/60 p-6 md:p-8 space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h2 class="text-[17px] font-bold text-slate-800 tracking-tight flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-full bg-white/50 shadow-sm flex items-center justify-center text-apple-blue">2</span>
+                        Penilaian Interview Akhir
+                    </h2>
+                    <span class="text-[11px] font-semibold text-slate-600 bg-white/75 border border-white px-3 py-1 rounded-full">
+                        Skala: 0 Tidak Teramati · 1 Kurang — 5 Sangat Baik
+                    </span>
+                </div>
+
+                <!-- PILIH LEVEL JABATAN & BIDANG JABATAN (1 BARIS KANAN-KIRI DROPDOWN) -->
+                <div class="bg-white/65 backdrop-blur-md rounded-2xl border border-white/85 px-4 py-3.5 shadow-2xs overflow-hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3 md:gap-3.5">
+                        <!-- Kiri: Level Jabatan -->
+                        <div class="min-w-0 flex items-center justify-between gap-2.5">
+                            <label for="level_jabatan_technical" class="text-[13px] font-bold text-slate-800 shrink-0 whitespace-nowrap">
+                                Level Jabatan <span class="text-rose-500">*</span>
+                            </label>
+                            <div class="relative flex-1 max-w-[190px] min-w-0">
+                                <select id="level_jabatan_technical" name="level_jabatan_technical" onchange="pilihLevelJabatan(this.value)"
+                                    class="w-full appearance-none pl-3 pr-8 py-2 rounded-xl border border-slate-200/90 bg-white/95 hover:bg-white focus:ring-4 focus:ring-apple-blue/20 focus:border-apple-blue outline-none transition-all text-[13px] font-semibold text-slate-700 cursor-pointer shadow-2xs truncate">
+                                    <option value="">Pilih...</option>
+                                    <option value="Staff">Staff</option>
+                                    <option value="Officer">Officer</option>
+                                    <option value="Manager">Manager</option>
+                                    <option value="Group Head">Group Head</option>
+                                    <option value="Pejabat Eksekutif">Pejabat Eksekutif</option>
+                                </select>
+                                <svg class="w-4 h-4 text-slate-500 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Pemisah Vertikal -->
+                        <div class="hidden md:block w-px h-7 bg-slate-200/80 justify-self-center"></div>
+
+                        <!-- Kanan: Bidang Jabatan -->
+                        <div class="min-w-0 flex items-center justify-between gap-2.5">
+                            <label for="kategori_sasaran_jabatan" class="text-[13px] font-bold text-slate-800 shrink-0 whitespace-nowrap">
+                                Bidang Jabatan <span class="text-rose-500">*</span>
+                            </label>
+                            <div class="relative flex-1 max-w-[190px] min-w-0">
+                                <select id="kategori_sasaran_jabatan" name="kategori_sasaran_jabatan" onchange="pilihRumpunJabatan(this.value)"
+                                    class="w-full appearance-none pl-3 pr-8 py-2 rounded-xl border border-slate-200/90 bg-white/95 hover:bg-white focus:ring-4 focus:ring-apple-blue/20 focus:border-apple-blue outline-none transition-all text-[13px] font-semibold text-slate-700 cursor-pointer shadow-2xs truncate">
+                                    <option value="">Pilih...</option>
+                                    <option value="Business">Business</option>
+                                    <option value="Business Support">Business Support</option>
+                                    <option value="Layanan">Layanan</option>
+                                </select>
+                                <svg class="w-4 h-4 text-slate-500 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SUB PENILAIAN 1: PENILAIAN TECHNICAL -->
+                <div class="space-y-3.5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+                        <div>
+                            <h3 class="text-[15px] font-bold text-slate-900">1. Penilaian Technical</h3>
+                                                    </div>
+                        <div class="flex items-center gap-1.5">
+                            <span id="badge_tech_total" class="text-[12px] font-mono font-bold text-slate-700 bg-white/80 border border-slate-200/80 px-2.5 py-0.5 rounded-full">Total: 0/50</span>
+                            <span id="badge_tech_avg" class="text-[12px] font-mono font-bold text-apple-blue bg-white/80 border border-blue-200/80 px-2.5 py-0.5 rounded-full">Rata-rata: 0.00</span>
+                        </div>
+                    </div>
+
+                    <input type="hidden" id="skor_technical" name="skor_technical" value="0.00">
+                    <input type="hidden" id="detail_technical" name="detail_technical" value="">
+                    <input type="hidden" id="skala_tech_pemahaman" name="skala_tech_pemahaman" value="0.00">
+                    <input type="hidden" id="skala_tech_pengalaman" name="skala_tech_pengalaman" value="0.00">
+                    <input type="hidden" id="skala_tech_metode" name="skala_tech_metode" value="0.00">
+                    <input type="hidden" id="skala_tech_strategi" name="skala_tech_strategi" value="0.00">
+                    <input type="hidden" id="skala_tech_tantangan" name="skala_tech_tantangan" value="0.00">
+
+                    <div id="container_penilaian_technical" class="space-y-3">
+                        <div class="rounded-2xl border border-dashed border-slate-300/90 bg-white/35 p-5 text-center">
+                            <p class="text-[13px] font-semibold text-slate-700">Pilih Level Jabatan dan Bidang Jabatan di atas terlebih dahulu</p>
+                            <p class="text-[11px] text-slate-500 mt-1">Daftar penilaian akan menyesuaikan konteks sasaran jabatan yang dipilih.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SUB PENILAIAN 2: PENILAIAN LAINNYA -->
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+                        <div>
+                            <h3 class="text-[15px] font-bold text-slate-900">2. Penilaian Lainnya</h3>
+                                                    </div>
+                        <div class="flex items-center gap-1.5">
+                            <span id="badge_lain_total" class="text-[12px] font-mono font-bold text-slate-700 bg-white/80 border border-slate-200/80 px-2.5 py-0.5 rounded-full">Total: 0/20</span>
+                            <span id="badge_lain_avg" class="text-[12px] font-mono font-bold text-emerald-700 bg-white/80 border border-emerald-200/80 px-2.5 py-0.5 rounded-full">Rata-rata: 0.00</span>
+                        </div>
+                    </div>
+
+                    <input type="hidden" id="skor_penilaian_lainnya" name="skor_penilaian_lainnya" value="0.00">
+                    <input type="hidden" id="detail_penilaian_lainnya" name="detail_penilaian_lainnya" value="">
+                    <input type="hidden" id="skala_lain_kesiapan" name="skala_lain_kesiapan" value="0.00">
+                    <input type="hidden" id="skala_lain_komitmen" name="skala_lain_komitmen" value="0.00">
+
+                    <div id="container_penilaian_lainnya" class="space-y-3"></div>
+                </div>
+            </div>
+
+            <!-- ===================================================================== -->
+            <!-- BAGIAN 3: HASIL AKHIR, PENETAPAN FINAL & KESIMPULAN INTERVIEW         -->
+            <!-- ===================================================================== -->
+            <div class="bg-white/40 backdrop-blur-2xl rounded-[2rem] shadow-[0_8px_32px_rgba(0,0,0,0.04)] border border-white/60 p-6 md:p-8">
+                <h2 class="text-[17px] font-bold text-slate-800 mb-5 tracking-tight flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-full bg-white/50 shadow-sm flex items-center justify-center text-apple-blue">3</span>
+                    Hasil Akhir, Penetapan Final & Kesimpulan Interview
+                </h2>
+
+                <div class="space-y-5">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                        <div>
+                            <label for="skor_akhir" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Skor Akhir</label>
+                            <input type="text" id="skor_akhir" name="skor_akhir" readonly value="0.00"
+                                class="w-full px-4 py-4 rounded-2xl border border-white/40 bg-white/30 backdrop-blur-lg text-slate-800 font-mono font-bold cursor-not-allowed outline-none text-center text-[16px] shadow-sm">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label for="hasil_akhir" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Rekomendasi Akhir</label>
+                            <input type="text" id="hasil_akhir" name="hasil_akhir" readonly placeholder="Terisi otomatis berdasarkan hasil penilaian..."
+                                class="w-full px-4 py-4 rounded-2xl border border-white/40 bg-white/30 backdrop-blur-lg text-apple-blue font-bold cursor-not-allowed outline-none text-center text-[16px] shadow-sm">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label for="jabatan_final" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Jabatan Final <span class="text-rose-500">*</span></label>
+                            <input type="text" id="jabatan_final" name="jabatan_final" required placeholder="Cth: Account Officer / Staff IT"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/45 backdrop-blur-md focus:bg-white/75 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px]">
+                        </div>
+                        <div>
+                            <label for="penempatan_final" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">Penempatan Final <span class="text-rose-500">*</span></label>
+                            <input type="text" id="penempatan_final" name="penempatan_final" required placeholder="Cth: KC Utama Bandung / Kantor Pusat"
+                                class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/45 backdrop-blur-md focus:bg-white/75 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px]">
+                        </div>
+                    </div>
+
+                    <!-- 4 BOX CATATAN & NARASI UNTUK PELAPORAN PDF -->
+                    <div class="pt-2 space-y-5">
+                        <div>
+                            <label for="catatan_kandidat" class="block text-[14px] font-semibold text-slate-800 mb-1 ml-1">
+                                1. Catatan Terkait Kandidat
+                            </label>
+                            <p class="text-[11px] text-slate-500 mb-2 ml-1">Catatan khusus panel interviewer, pertimbangan penempatan, atau hal yang perlu diperhatikan.</p>
+                            <textarea id="catatan_kandidat" name="catatan_kandidat" rows="3"
+                                placeholder="Tuliskan catatan observasi panel interviewer..."
+                                class="w-full px-4 py-3.5 rounded-3xl border border-white/70 bg-white/65 backdrop-blur-md focus:bg-white/90 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all resize-y min-h-[100px] text-[14px] leading-relaxed"></textarea>
+                        </div>
+
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5 ml-1 mr-1">
+                                <div>
+                                    <label for="narasi_technical" class="block text-[14px] font-semibold text-slate-800">
+                                        2. Narasi Penilaian Technical
+                                    </label>
+                                    <p class="text-[11px] text-slate-500">Ringkasan 1 paragraf berbasis 5 sasaran technical sesuai sasaran jabatan (dapat diedit).</p>
+                                </div>
+                                <button type="button" onclick="resetNarasiOtomatis('tech')"
+                                    class="text-[11px] font-semibold text-slate-700 bg-white/85 hover:bg-white border border-slate-200/80 px-3 py-1 rounded-xl transition-colors cursor-pointer">
+                                    🔄 Generate Ulang
+                                </button>
+                            </div>
+                            <textarea id="narasi_technical" name="narasi_technical" rows="4"
+                                placeholder="Narasi Penilaian Technical akan otomatis tersusun setelah sasaran jabatan & indikator diisi..."
+                                class="w-full px-4 py-3.5 rounded-3xl border border-white/70 bg-white/65 backdrop-blur-md focus:bg-white/90 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all resize-y min-h-[110px] text-[14px] leading-relaxed"></textarea>
+                        </div>
+
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5 ml-1 mr-1">
+                                <div>
+                                    <label for="narasi_penilaian_lainnya" class="block text-[14px] font-semibold text-slate-800">
+                                        3. Narasi Penilaian Lainnya
+                                    </label>
+                                    <p class="text-[11px] text-slate-500">Ringkasan 1 paragraf kesiapan kompetensi diri dan komitmen bergabung kandidat.</p>
+                                </div>
+                                <button type="button" onclick="resetNarasiOtomatis('lain')"
+                                    class="text-[11px] font-semibold text-slate-700 bg-white/85 hover:bg-white border border-slate-200/80 px-3 py-1 rounded-xl transition-colors cursor-pointer">
+                                    🔄 Generate Ulang
+                                </button>
+                            </div>
+                            <textarea id="narasi_penilaian_lainnya" name="narasi_penilaian_lainnya" rows="3"
+                                placeholder="Narasi Kesiapan Kompetensi Diri & Komitmen Bergabung akan otomatis tersusun..."
+                                class="w-full px-4 py-3.5 rounded-3xl border border-white/70 bg-white/65 backdrop-blur-md focus:bg-white/90 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all resize-y min-h-[100px] text-[14px] leading-relaxed"></textarea>
+                        </div>
+
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5 ml-1 mr-1">
+                                <div>
+                                    <label for="konklusi" class="block text-[14px] font-semibold text-slate-800">
+                                        4. Kesimpulan Interview Akhir <span class="text-rose-500">*</span>
+                                    </label>
+                                    <p class="text-[11px] text-slate-500">Ringkasan keputusan akhir yang memadukan Jabatan Final, Penempatan Final, dan skor evaluasi.</p>
+                                </div>
+                                <button type="button" onclick="resetNarasiOtomatis('konklusi')"
+                                    class="text-[11px] font-semibold text-slate-700 bg-white/85 hover:bg-white border border-slate-200/80 px-3 py-1 rounded-xl transition-colors cursor-pointer">
+                                    🔄 Generate Ulang
+                                </button>
+                            </div>
+                            <textarea id="konklusi" name="konklusi" rows="4" required
+                                placeholder="Kesimpulan Interview Akhir akan otomatis dirangkai..."
+                                class="w-full px-4 py-3.5 rounded-3xl border border-emerald-200/80 bg-emerald-50/45 backdrop-blur-md focus:bg-white/90 focus:ring-4 focus:ring-emerald-500/20 outline-none transition-all resize-y min-h-[115px] text-[14px] leading-relaxed"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================================================================== -->
+            <!-- BAGIAN 4: INFORMASI PELAKSANAAN INTERVIEW AKHIR                       -->
+            <!-- ===================================================================== -->
+            <div class="bg-white/40 backdrop-blur-2xl rounded-[2rem] shadow-[0_8px_32px_rgba(0,0,0,0.04)] border border-white/60 p-6 md:p-8 space-y-5">
+                <h2 class="text-[17px] font-bold text-slate-800 tracking-tight flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-full bg-white/50 shadow-sm flex items-center justify-center text-apple-blue">4</span>
+                    Informasi Pelaksanaan Interview Akhir
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div>
+                        <label for="tanggal_interview" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">
+                            Tanggal Interview <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="date" id="tanggal_interview" name="tanggal_interview" required
+                            class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/55 backdrop-blur-md focus:bg-white/85 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px]">
+                    </div>
+                    <div>
+                        <label for="lokasi_interview" class="block text-[14px] font-medium text-slate-700 mb-2 ml-1">
+                            Lokasi Interview <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" id="lokasi_interview" name="lokasi_interview" required
+                            placeholder="Cth: Menara bjb Lt. 12 / Online via Zoom"
+                            class="w-full px-4 py-3.5 rounded-2xl border border-white/60 bg-white/55 backdrop-blur-md focus:bg-white/85 focus:ring-4 focus:ring-apple-blue/20 outline-none transition-all text-[15px]">
+                    </div>
+                </div>
+
+                <!-- Upload Dokumentasi Interview -->
+                <div>
+                    <div class="flex items-center justify-between mb-2 ml-1 mr-1">
+                        <label class="text-[14px] font-medium text-slate-700">
+                            Upload Dokumentasi Interview
+                        </label>
+                        <button type="button" id="btnHapusDokumentasi" onclick="hapusDokumentasiInterview()"
+                            class="hidden text-[11px] font-semibold text-rose-600 bg-rose-500/10 hover:bg-rose-500/20 px-2.5 py-1 rounded-lg transition-colors cursor-pointer">
+                            Hapus Foto
+                        </button>
+                    </div>
+
+                    <input type="file" id="file_dokumentasi_interview" accept="image/*" class="hidden" onchange="handleUploadDokumentasi(this)">
+
+                    <div id="dropzoneDokumentasi" onclick="document.getElementById('file_dokumentasi_interview').click()"
+                        class="w-full min-h-[132px] rounded-3xl border border-dashed border-slate-300/90 bg-white/55 hover:bg-white/80 backdrop-blur-md flex flex-col items-center justify-center p-4 cursor-pointer transition-all overflow-hidden text-center">
+                        <div id="placeholderDokumentasi" class="space-y-1.5">
+                            <div class="w-10 h-10 mx-auto rounded-2xl bg-apple-blue/10 text-apple-blue flex items-center justify-center text-[18px]">
+                                📸
+                            </div>
+                            <p class="text-[13px] font-semibold text-slate-800">Klik untuk mengunggah foto dokumentasi sesi interview</p>
+                            <p class="text-[11px] text-slate-500">Format JPG / PNG (foto ruangan atau tangkapan layar Zoom)</p>
+                        </div>
+                        <img id="previewDokumentasi" src="" alt="Preview Dokumentasi" class="hidden max-h-56 rounded-2xl object-contain shadow-sm">
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================================================================== -->
+            <!-- BAGIAN 5: PANEL INTERVIEWER (STATIS ANTI-HILANG: 2 / 3 INTERVIEWER)   -->
+            <!-- ===================================================================== -->
+            <div class="bg-white/40 backdrop-blur-2xl rounded-[2rem] shadow-[0_8px_32px_rgba(0,0,0,0.04)] border border-white/60 p-6 md:p-8 space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h2 class="text-[17px] font-bold text-slate-800 tracking-tight flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-full bg-white/50 shadow-sm flex items-center justify-center text-apple-blue">5</span>
+                        Panel Interviewer
+                    </h2>
+
+                    <div class="inline-flex bg-slate-900/[0.06] p-1 rounded-2xl border border-white/70">
+                        <button type="button" id="btnPanel2" onclick="setJumlahInterviewer(2)"
+                            class="px-3.5 py-1.5 rounded-xl text-[12px] font-bold bg-white text-apple-blue shadow-sm transition-all cursor-pointer">
+                            👥 2 Interviewer
+                        </button>
+                        <button type="button" id="btnPanel3" onclick="setJumlahInterviewer(3)"
+                            class="px-3.5 py-1.5 rounded-xl text-[12px] font-bold text-slate-600 hover:text-slate-900 transition-all cursor-pointer">
+                            👥+ 3 Interviewer (Opsional)
+                        </button>
+                    </div>
+                </div>
+
+                <input type="hidden" id="jumlah_interviewer" name="jumlah_interviewer" value="2">
+
+                <div id="containerPanelInterviewer" class="space-y-5">
+                    <!-- INTERVIEWER 1 (WAJIB) -->
+                    <div id="card_interviewer_1" class="rounded-3xl bg-white/50 border border-white/80 p-5 space-y-4 shadow-2xs">
+                        <div class="flex items-center justify-between border-b border-slate-200/70 pb-2.5">
+                            <span class="text-[14px] font-bold text-slate-900">Interviewer 1 <span class="text-rose-500">*</span></span>
+                            <span class="text-[11px] font-semibold text-slate-500">Panel Utama</span>
+                        </div>
+
+                        <div>
+                            <label for="nama_interviewer_1" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Nama Lengkap Interviewer 1</label>
+                            <input type="text" id="nama_interviewer_1" name="nama_interviewer_1" required placeholder="Nama lengkap..."
+                                class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="jabatan_interviewer_1" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Jabatan</label>
+                                <input type="text" id="jabatan_interviewer_1" name="jabatan_interviewer_1" required placeholder="Cth: Group Head / Manager"
+                                    class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                            </div>
+                            <div>
+                                <label for="unit_kerja_1" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Unit Kerja</label>
+                                <input type="text" id="unit_kerja_1" name="unit_kerja_1" required placeholder="Cth: Divisi Human Capital"
+                                    class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                            </div>
+                        </div>
+
+                        <div class="pt-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[13px] font-medium text-slate-700 ml-1">Tanda Tangan Interviewer 1 <span class="text-rose-500">*</span></span>
+                                <div class="inline-flex bg-slate-900/[0.05] p-1 rounded-xl border border-white/60">
+                                    <button type="button" id="tab_ttd_1_draw" onclick="switchTtdPanelMode(1, 'draw')"
+                                        class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-white text-apple-blue shadow-2xs cursor-pointer">✍️ Gambar</button>
+                                    <button type="button" id="tab_ttd_1_upload" onclick="switchTtdPanelMode(1, 'upload')"
+                                        class="px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-600 cursor-pointer">📤 PNG</button>
+                                </div>
+                            </div>
+
+                            <div id="panel_ttd_1_draw" class="bg-white/60 rounded-2xl border border-white/80 p-2.5">
+                                <div class="relative w-full h-32 rounded-xl bg-white/95 border border-dashed border-slate-300 overflow-hidden">
+                                    <canvas id="sigCanvas_1" style="touch-action:none;" class="w-full h-full cursor-crosshair block"></canvas>
+                                    <div id="sigPlaceholder_1" class="absolute inset-0 flex items-center justify-center pointer-events-none text-slate-400 text-[12px]">
+                                        Goreskan tanda tangan Interviewer 1
+                                    </div>
+                                </div>
+                                <div class="flex justify-end mt-1.5">
+                                    <button type="button" onclick="clearSigPanel(1)" class="text-[11px] font-semibold text-rose-500 bg-rose-500/10 px-2.5 py-1 rounded-lg cursor-pointer">Hapus</button>
+                                </div>
+                            </div>
+
+                            <div id="panel_ttd_1_upload" class="hidden bg-white/60 rounded-2xl border border-white/80 p-3">
+                                <input type="file" id="file_ttd_1" accept="image/png" class="hidden" onchange="handleUploadTtdPanel(1, this)">
+                                <div onclick="document.getElementById('file_ttd_1').click()"
+                                    class="w-full h-28 rounded-xl bg-checkerboard border border-dashed border-slate-300 flex items-center justify-center cursor-pointer overflow-hidden p-2">
+                                    <span id="upPlaceholder_1" class="text-[12px] text-slate-500">Klik untuk pilih file tanda tangan (.PNG)</span>
+                                    <img id="upPreview_1" src="" class="hidden max-h-24 object-contain">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- INTERVIEWER 2 (WAJIB) -->
+                    <div id="card_interviewer_2" class="rounded-3xl bg-white/50 border border-white/80 p-5 space-y-4 shadow-2xs">
+                        <div class="flex items-center justify-between border-b border-slate-200/70 pb-2.5">
+                            <span class="text-[14px] font-bold text-slate-900">Interviewer 2 <span class="text-rose-500">*</span></span>
+                            <span class="text-[11px] font-semibold text-slate-500">Panel Pendamping</span>
+                        </div>
+
+                        <div>
+                            <label for="nama_interviewer_2" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Nama Lengkap Interviewer 2</label>
+                            <input type="text" id="nama_interviewer_2" name="nama_interviewer_2" required placeholder="Nama lengkap..."
+                                class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="jabatan_interviewer_2" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Jabatan</label>
+                                <input type="text" id="jabatan_interviewer_2" name="jabatan_interviewer_2" required placeholder="Cth: Manager / Officer"
+                                    class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                            </div>
+                            <div>
+                                <label for="unit_kerja_2" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Unit Kerja</label>
+                                <input type="text" id="unit_kerja_2" name="unit_kerja_2" required placeholder="Cth: Divisi Terkait"
+                                    class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                            </div>
+                        </div>
+
+                        <div class="pt-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[13px] font-medium text-slate-700 ml-1">Tanda Tangan Interviewer 2 <span class="text-rose-500">*</span></span>
+                                <div class="inline-flex bg-slate-900/[0.05] p-1 rounded-xl border border-white/60">
+                                    <button type="button" id="tab_ttd_2_draw" onclick="switchTtdPanelMode(2, 'draw')"
+                                        class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-white text-apple-blue shadow-2xs cursor-pointer">✍️ Gambar</button>
+                                    <button type="button" id="tab_ttd_2_upload" onclick="switchTtdPanelMode(2, 'upload')"
+                                        class="px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-600 cursor-pointer">📤 PNG</button>
+                                </div>
+                            </div>
+
+                            <div id="panel_ttd_2_draw" class="bg-white/60 rounded-2xl border border-white/80 p-2.5">
+                                <div class="relative w-full h-32 rounded-xl bg-white/95 border border-dashed border-slate-300 overflow-hidden">
+                                    <canvas id="sigCanvas_2" style="touch-action:none;" class="w-full h-full cursor-crosshair block"></canvas>
+                                    <div id="sigPlaceholder_2" class="absolute inset-0 flex items-center justify-center pointer-events-none text-slate-400 text-[12px]">
+                                        Goreskan tanda tangan Interviewer 2
+                                    </div>
+                                </div>
+                                <div class="flex justify-end mt-1.5">
+                                    <button type="button" onclick="clearSigPanel(2)" class="text-[11px] font-semibold text-rose-500 bg-rose-500/10 px-2.5 py-1 rounded-lg cursor-pointer">Hapus</button>
+                                </div>
+                            </div>
+
+                            <div id="panel_ttd_2_upload" class="hidden bg-white/60 rounded-2xl border border-white/80 p-3">
+                                <input type="file" id="file_ttd_2" accept="image/png" class="hidden" onchange="handleUploadTtdPanel(2, this)">
+                                <div onclick="document.getElementById('file_ttd_2').click()"
+                                    class="w-full h-28 rounded-xl bg-checkerboard border border-dashed border-slate-300 flex items-center justify-center cursor-pointer overflow-hidden p-2">
+                                    <span id="upPlaceholder_2" class="text-[12px] text-slate-500">Klik untuk pilih file tanda tangan (.PNG)</span>
+                                    <img id="upPreview_2" src="" class="hidden max-h-24 object-contain">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- INTERVIEWER 3 (OPSIONAL - TAMPIL SAAT TOGGLE 3 INTERVIEWER DIPILIH) -->
+                    <div id="card_interviewer_3" class="hidden rounded-3xl bg-white/50 border border-indigo-200/80 p-5 space-y-4 shadow-2xs animate-card-reveal">
+                        <div class="flex items-center justify-between border-b border-slate-200/70 pb-2.5">
+                            <span class="text-[14px] font-bold text-slate-900">
+                                Interviewer 3
+                                <span class="text-[11px] font-semibold text-indigo-600 bg-indigo-500/10 px-2 py-0.5 rounded-full ml-1">Opsional</span>
+                            </span>
+                            <button type="button" onclick="setJumlahInterviewer(2)" class="text-[11px] font-semibold text-slate-500 hover:text-rose-600 cursor-pointer">
+                                Tutup Panel 3 ×
+                            </button>
+                        </div>
+
+                        <div>
+                            <label for="nama_interviewer_3" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Nama Lengkap Interviewer 3</label>
+                            <input type="text" id="nama_interviewer_3" name="nama_interviewer_3" placeholder="Nama lengkap..."
+                                class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="jabatan_interviewer_3" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Jabatan</label>
+                                <input type="text" id="jabatan_interviewer_3" name="jabatan_interviewer_3" placeholder="Cth: Group Head / Manager"
+                                    class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                            </div>
+                            <div>
+                                <label for="unit_kerja_3" class="block text-[13px] font-medium text-slate-700 mb-1.5 ml-1">Unit Kerja</label>
+                                <input type="text" id="unit_kerja_3" name="unit_kerja_3" placeholder="Cth: Divisi Terkait"
+                                    class="w-full px-4 py-3 rounded-2xl border border-white/70 bg-white/60 focus:bg-white outline-none text-[14px]">
+                            </div>
+                        </div>
+
+                        <div class="pt-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[13px] font-medium text-slate-700 ml-1">Tanda Tangan Interviewer 3</span>
+                                <div class="inline-flex bg-slate-900/[0.05] p-1 rounded-xl border border-white/60">
+                                    <button type="button" id="tab_ttd_3_draw" onclick="switchTtdPanelMode(3, 'draw')"
+                                        class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-white text-apple-blue shadow-2xs cursor-pointer">✍️ Gambar</button>
+                                    <button type="button" id="tab_ttd_3_upload" onclick="switchTtdPanelMode(3, 'upload')"
+                                        class="px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-600 cursor-pointer">📤 PNG</button>
+                                </div>
+                            </div>
+
+                            <div id="panel_ttd_3_draw" class="bg-white/60 rounded-2xl border border-white/80 p-2.5">
+                                <div class="relative w-full h-32 rounded-xl bg-white/95 border border-dashed border-slate-300 overflow-hidden">
+                                    <canvas id="sigCanvas_3" style="touch-action:none;" class="w-full h-full cursor-crosshair block"></canvas>
+                                    <div id="sigPlaceholder_3" class="absolute inset-0 flex items-center justify-center pointer-events-none text-slate-400 text-[12px]">
+                                        Goreskan tanda tangan Interviewer 3
+                                    </div>
+                                </div>
+                                <div class="flex justify-end mt-1.5">
+                                    <button type="button" onclick="clearSigPanel(3)" class="text-[11px] font-semibold text-rose-500 bg-rose-500/10 px-2.5 py-1 rounded-lg cursor-pointer">Hapus</button>
+                                </div>
+                            </div>
+
+                            <div id="panel_ttd_3_upload" class="hidden bg-white/60 rounded-2xl border border-white/80 p-3">
+                                <input type="file" id="file_ttd_3" accept="image/png" class="hidden" onchange="handleUploadTtdPanel(3, this)">
+                                <div onclick="document.getElementById('file_ttd_3').click()"
+                                    class="w-full h-28 rounded-xl bg-checkerboard border border-dashed border-slate-300 flex items-center justify-center cursor-pointer overflow-hidden p-2">
+                                    <span id="upPlaceholder_3" class="text-[12px] text-slate-500">Klik untuk pilih file tanda tangan (.PNG)</span>
+                                    <img id="upPreview_3" src="" class="hidden max-h-24 object-contain">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tombol Submit -->
+            <button type="submit" class="btn-submit w-full flex justify-center items-center py-4 px-4 rounded-[2rem] shadow-lg text-[17px] font-bold text-white bg-apple-blue hover:bg-apple-blueHover backdrop-blur-xl border border-blue-400/50 focus:outline-none focus:ring-4 focus:ring-apple-blue/40 transition-all disabled:opacity-70 disabled:cursor-not-allowed mt-8 mb-4 cursor-pointer">
+                Simpan Hasil Interview Akhir
+            </button>
+        </form>
+    </div>
+
+    <!-- Modal Sukses -->
+    <div id="modalSukses" class="hidden fixed inset-0 z-50 flex justify-center items-center bg-slate-900/20 backdrop-blur-xl p-4">
+        <div class="bg-white/85 backdrop-blur-2xl p-8 rounded-[2.5rem] border border-white text-center max-w-sm w-full shadow-2xl">
+            <div class="w-20 h-20 mx-auto bg-green-500/10 rounded-full flex items-center justify-center mb-5 border border-green-500/20">
+                <svg class="w-10 h-10 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <h2 class="text-[22px] font-bold text-slate-800 mb-2">Berhasil Disimpan</h2>
+            <p id="modalSuksesDesc" class="text-[14px] text-slate-600 mb-6 leading-relaxed">Hasil Interview Akhir telah tersimpan.</p>
+            <button onclick="document.getElementById('modalSukses').style.display='none'" class="w-full bg-apple-blue hover:bg-apple-blueHover text-white font-bold py-3.5 px-4 rounded-3xl transition-colors text-[16px]">
+                Selesai
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // GANTI DENGAN URL WEB APP DEPLOYMENT DARI Code_InterviewAkhir.gs
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbwQ2wc2GYejv4dJhznzz_TGI8bR2OL3l4v6N7iuWBcxAnG19IjdqUsx9kh4HgQk9o1fWQ/exec';
+
+        // ==============================================================
+        // 1. MATRIKS PENILAIAN TECHNICAL (4 LEVEL JABATAN x 3 BIDANG x 5 SASARAN x 2 INDIKATOR)
+        // ==============================================================
+        const SASARAN_META = [
+            { hiddenName: 'skala_tech_pemahaman', nama: 'Pemahaman Sasaran Jabatan', keys: ['skala_tech_1_1', 'skala_tech_1_2'] },
+            { hiddenName: 'skala_tech_pengalaman', nama: 'Relevansi Pengalaman terhadap Sasaran Jabatan', keys: ['skala_tech_2_1', 'skala_tech_2_2'] },
+            { hiddenName: 'skala_tech_metode', nama: 'Metode Kerja Sasaran Jabatan', keys: ['skala_tech_3_1', 'skala_tech_3_2'] },
+            { hiddenName: 'skala_tech_strategi', nama: 'Strategi / Perencanaan Sasaran Jabatan', keys: ['skala_tech_4_1', 'skala_tech_4_2'] },
+            { hiddenName: 'skala_tech_tantangan', nama: 'Tantangan Sasaran Jabatan', keys: ['skala_tech_5_1', 'skala_tech_5_2'] }
+        ];
+
+        const NARASI_TECHNICAL_MATRIX = {
+            'Staff': {
+                'Business': [
+                    [
+                        'Memahami tugas dasar pemasaran produk dana/kredit/fee-based serta karakteristik segmen nasabah yang dilayani sehari-hari.',
+                        'Menguasai tahapan operasional penjualan mulai dari pengumpulan data prospek, kelengkapan berkas, hingga proses pengajuan transaksi sesuai SOP.'
+                    ],
+                    [
+                        'Memiliki pengalaman dalam aktivitas penawaran produk, pelayanan transaksi nasabah, atau pencatatan administrasi penjualan.',
+                        'Mampu menerapkan keterampilan komunikasi dan ketelitian administrasi dari pengalaman sebelumnya untuk mendukung pencapaian target harian.'
+                    ],
+                    [
+                        'Menerapkan metode kerja yang tertib dalam mencatat daftar prospek, melakukan kunjungan/penawaran, serta tindak lanjut (follow-up) sesuai arahan.',
+                        'Menjalankan setiap tahapan pemrosesan nasabah dengan teliti, akurat, dan patuh terhadap ketentuan dasar kehati-hatian serta SOP yang berlaku.'
+                    ],
+                    [
+                        'Mampu menyusun jadwal kerja harian/mingguan secara teratur untuk menuntaskan target akuisisi dan pemeliharaan nasabah kelolaan.',
+                        'Menunjukkan sikap proaktif mencari prospek baru di lapangan serta sigap berkonsultasi dengan atasan saat menemui kendala.'
+                    ],
+                    [
+                        'Memahami kendala dasar dalam aktivitas penjualan (penolakan calon nasabah dan ketidaklengkapan dokumen) beserta langkah penyelesaiannya.',
+                        'Menunjukkan ketekunan, sikap pantang menyerah, dan kecepatan beradaptasi terhadap ritme kerja lapangan maupun ketentuan produk.'
+                    ]
+                ],
+                'Business Support': [
+                    [
+                        'Memahami tugas pokok pelaksana administratif/teknis dalam mendukung kelancaran operasional dan ketepatan dokumen unit kerja.',
+                        'Menguasai prosedur kerja baku, alur verifikasi dasar, dan standar waktu penyelesaian tugas harian (SLA) di bidangnya.'
+                    ],
+                    [
+                        'Memiliki latar belakang pendidikan, magang, atau pengalaman kerja operasional/administratif yang relevan dengan bidang tugas yang dilamar.',
+                        'Mampu menunjukkan ketelitian dalam penginputan data, pengarsipan, atau penyusunan laporan rutin dari pengalaman sebelumnya.'
+                    ],
+                    [
+                        'Menerapkan metode kerja yang runtut, teliti, berbasis daftar periksa (checklist), dan terdokumentasi rapi sesuai SOP.',
+                        'Mampu mengoperasikan perangkat kerja digital/perkantoran secara efektif guna memastikan pekerjaan selesai tepat waktu tanpa kesalahan berulang.'
+                    ],
+                    [
+                        'Mampu mengatur urutan prioritas tugas harian secara sistematis agar seluruh permintaan dukungan operasional terpenuhi sesuai jadwal.',
+                        'Inisiatif merapikan pencatatan atau mengusulkan penyesuaian teknis sederhana agar alur kerja sehari-hari lebih tertib.'
+                    ],
+                    [
+                        'Memahami potensi kesalahan input data, keterlambatan proses, maupun ketidaksesuaian dokumen pada lingkup tugasnya.',
+                        'Mampu menjaga ketelitian, kepatuhan aturan, dan ketenangan saat menghadapi beban kerja rutin yang padat.'
+                    ]
+                ],
+                'Layanan': [
+                    [
+                        'Memahami standar layanan prima (service excellence), tata krama komunikasi perbankan, dan peran frontliner dalam menjaga citra bank.',
+                        'Menguasai informasi produk dana, alur transaksi harian di counter/layanan, serta ketentuan dasar pelayanan nasabah.'
+                    ],
+                    [
+                        'Memiliki pengalaman berinteraksi langsung dengan pelanggan/publik, memproses transaksi rutin, atau memberikan informasi layanan.',
+                        'Mampu menunjukkan konsistensi sikap ramah, sabar, dan cekatan dalam melayani berbagai karakter pelanggan dari pengalaman sebelumnya.'
+                    ],
+                    [
+                        'Menerapkan alur layanan secara runtut, sigap, dan teliti (prinsip zero-defect) dalam memverifikasi identitas maupun memproses transaksi.',
+                        'Mampu mendengarkan kebutuhan nasabah dengan empati untuk memberikan informasi produk dan solusi transaksi yang tepat.'
+                    ],
+                    [
+                        'Mampu menyiapkan kesiapan perangkat kerja dan ritme pelayanan harian agar antrean tertangani cepat sesuai standar waktu layanan.',
+                        'Memiliki inisiatif sederhana namun berdampak untuk menciptakan pengalaman layanan yang ramah, nyaman, dan berkesan bagi nasabah.'
+                    ],
+                    [
+                        'Memahami potensi kesalahan transaksi harian dan keluhan dasar nasabah di titik layanan beserta prosedur eskalasinya.',
+                        'Mampu mengendalikan emosi, tetap sopan, dan menjaga ketenangan saat menghadapi antrean ramai atau nasabah yang terburu-buru.'
+                    ]
+                ]
+            },
+            'Officer': {
+                'Business': [
+                    [
+                        'Memahami target akuisisi (dana, kredit, dan fee-based), dinamika segmen pasar, serta struktur imbal hasil dan fitur produk perbankan.',
+                        'Menguasai proses bisnis end-to-end mulai dari akuisisi prospek, analisis kelayakan kredit/bisnis, strukturisasi fasilitas, hingga pemeliharaan portofolio.'
+                    ],
+                    [
+                        'Memiliki rekam jejak pencapaian target bisnis, analisis kelayakan nasabah, serta negosiasi komersial dengan nasabah/mitra.',
+                        'Mampu memanfaatkan jejaring relasi, wawasan sektor usaha, dan teknik solusi keuangan dari pengalaman sebelumnya untuk memperluas portofolio bank.'
+                    ],
+                    [
+                        'Menerapkan pengelolaan pipeline berbasis analisis potensi, kunjungan terarah (account planning), dan evaluasi konversi prospek secara terukur.',
+                        'Menjalankan analisis risiko awal secara tajam serta menjaga keseimbangan antara ekspansi bisnis dan prinsip prudential banking.'
+                    ],
+                    [
+                        'Mampu menyusun rencana akuisisi dan cross-selling berbasis pemetaan kebutuhan finansial nasabah (needs-based selling) untuk mencapai target.',
+                        'Proaktif mengidentifikasi peluang segmen/ekosistem baru di wilayah kerja serta merancang pendekatan penetrasi yang efektif.'
+                    ],
+                    [
+                        'Memahami risiko kualitas portofolio (early warning signal NPL, kelayakan arus kas nasabah, dan persaingan suku bunga/produk) beserta mitigasinya.',
+                        'Menunjukkan ketangguhan analitis dan komersial dalam menyelesaikan negosiasi kompleks serta mempertahankan kualitas kredit/dana kelolaan.'
+                    ]
+                ],
+                'Business Support': [
+                    [
+                        'Memahami peran analitis dan teknis unit pendukung dalam menjaga keandalan sistem, kualitas kebijakan operasional, dan kepatuhan SLA.',
+                        'Menguasai regulasi terkait, standar kontrol internal, serta keterkaitan hasil analisis/output teknisnya terhadap kinerja unit bisnis.'
+                    ],
+                    [
+                        'Memiliki pengalaman teknis dan analitis yang mendalam dalam penyusunan kajian, pengelolaan proyek, atau pemecahan masalah operasional.',
+                        'Mampu memberikan rekomendasi berbasis data dan keahlian fungsional yang terbukti meningkatkan kualitas pengambilan keputusan.'
+                    ],
+                    [
+                        'Menerapkan metode kerja berbasis analisis data, pengujian akurasi, dokumentasi terstandar, serta kepatuhan terhadap mekanisme kontrol.',
+                        'Mampu berkoordinasi aktif lintas fungsi dan mengoptimalkan perangkat analitik/digital untuk menyelesaikan permasalahan teknis secara tuntas.'
+                    ],
+                    [
+                        'Mampu merancang rencana kerja proyek/analisis, mengidentifikasi hambatan alur proses, dan mengusulkan perbaikan prosedur kerja.',
+                        'Antisipatif terhadap kebutuhan unit bisnis maupun penyesuaian ketentuan baru dengan menyiapkan kajian teknis secara proaktif.'
+                    ],
+                    [
+                        'Memahami potensi risiko operasional, ketidaksesuaian regulasi, maupun celah pengendalian pada lingkup fungsinya beserta mitigasinya.',
+                        'Mampu menjaga objektivitas profesional, ketajaman analisis, dan ketenangan saat menangani tenggat waktu ketat atau isu teknis lintas unit.'
+                    ]
+                ],
+                'Layanan': [
+                    [
+                        'Memahami standar mutu layanan (service excellence), pengelolaan pengalaman nasabah (customer experience), dan keterkaitan layanan dengan retensi bisnis.',
+                        'Menguasai kebijakan transaksi perbankan, ketentuan perlindungan konsumen, serta prosedur penanganan kasus layanan yang kompleks.'
+                    ],
+                    [
+                        'Memiliki pengalaman solid dalam penanganan transaksi bernilai tinggi, penyelesaian keluhan nasabah eskalasi, dan konsultasi produk.',
+                        'Mampu menjadi rujukan standar profesionalisme, ketelitian operasional, dan empati layanan bagi rekan kerja di titik layanan.'
+                    ],
+                    [
+                        'Menerapkan pendekatan konsultatif (needs-based service) untuk menggali kebutuhan finansial nasabah dan mendorong rujukan bisnis (referral) secara alami.',
+                        'Menjaga akurasi verifikasi, kepatuhan anti-fraud operasional, dan konsistensi standar layanan di seluruh interaksi tatap muka maupun digital.'
+                    ],
+                    [
+                        'Mampu merencanakan pengelolaan ritme layanan, tindak lanjut umpan balik nasabah, dan inisiatif peningkatan kualitas interaksi layanan.',
+                        'Proaktif mengidentifikasi titik friksi pada alur pelayanan nasabah dan mengusulkan solusi perbaikan yang praktis.'
+                    ],
+                    [
+                        'Memahami risiko fraud transaksi, kesalahan operasional berdampak finansial, serta eskalasi komplain nasabah prioritas beserta penanganannya.',
+                        'Mampu mengambil langkah penyelesaian masalah (service recovery) yang taktis, tenang, dan menjaga kepercayaan nasabah.'
+                    ]
+                ]
+            },
+            'Manager': {
+                'Business': [
+                    [
+                        'Memahami target kinerja bisnis unit/bagian/KCP (pertumbuhan dana, ekspansi kredit, fee-based income, dan margin/profitabilitas portofolio).',
+                        'Menguasai pengelolaan siklus bisnis secara menyeluruh mencakup penelaahan kelayakan pembiayaan, pricing, manajemen risiko, dan kepatuhan.'
+                    ],
+                    [
+                        'Memiliki rekam jejak kepemimpinan dalam mengelola tim penjualan/RM, menumbuhkan portofolio segmen potensial, dan membina mitra strategis.',
+                        'Mampu mentransfer kapabilitas pemasaran, negosiasi, dan manajemen akun kepada tim guna mendongkrak produktivitas unit secara konsisten.'
+                    ],
+                    [
+                        'Menerapkan sistem manajemen kinerja tim berbasis KPI, disiplin pipeline review berkala, serta pembinaan produktivitas per anggota tim.',
+                        'Menjaga keseimbangan sehat antara pencapaian target pertumbuhan bisnis unit dengan kualitas aset (NPL terjaga) dan prinsip kehati-hatian.'
+                    ],
+                    [
+                        'Mampu merumuskan rencana bisnis tahunan/triwulanan unit, strategi penetrasi segmen unggulan, dan optimalisasi cross-selling lintas produk.',
+                        'Mampu membaca dinamika persaingan pasar lokal dan mengeksekusi penyesuaian taktis untuk mempertahankan serta memperluas pangsa pasar.'
+                    ],
+                    [
+                        'Memahami eksposur risiko bisnis pada level unit (konsentrasi portofolio, potensi pemburukan kolektibilitas, dan tekanan margin) beserta mitigasinya.',
+                        'Menunjukkan kepemimpinan manajerial yang tegas, tangguh dalam pengambilan keputusan komersial, dan efektif memotivasi tim di bawah tekanan target.'
+                    ]
+                ],
+                'Business Support': [
+                    [
+                        'Memahami peran manajerial unit pendukung dalam memperkuat tata kelola operasional, efisiensi proses, dan dukungan terhadap pencapaian target bank.',
+                        'Menguasai kerangka regulasi perbankan/OJK di bidangnya serta implikasinya terhadap kebijakan internal dan operasional unit bisnis.'
+                    ],
+                    [
+                        'Memiliki pengalaman manajerial dalam memimpin tim spesialis/operasional, mengelola proyek lintas fungsi, dan menyusun rekomendasi kebijakan.',
+                        'Mampu membina kompetensi anggota tim serta menjembatani kebutuhan unit bisnis dengan standar kepatuhan dan pengendalian internal.'
+                    ],
+                    [
+                        'Menerapkan tata kelola kerja berbasis KPI dan SLA, mekanisme pengawasan berjenjang (maker-checker-approver), serta evaluasi berbasis data.',
+                        'Mampu mengorkestrasi kolaborasi lintas unit dan memanfaatkan digitalisasi/otomasi proses untuk meningkatkan kecepatan serta akurasi kerja.'
+                    ],
+                    [
+                        'Mampu menyusun rencana kerja tahunan unit, peta jalan perbaikan alur proses (process improvement), dan alokasi beban kerja tim secara optimal.',
+                        'Antisipatif terhadap perubahan regulasi maupun kebutuhan ekspansi bisnis dengan menyiapkan penyesuaian SOP dan kesiapan tim lebih awal.'
+                    ],
+                    [
+                        'Memahami risiko operasional, kepatuhan, hukum, maupun potensi temuan audit pada fungsinya serta merancang kontrol preventif yang efektif.',
+                        'Mampu mengelola eskalasi isu operasional lintas unit secara objektif, solutif, dan menjaga integritas tata kelola dalam tenggat waktu ketat.'
+                    ]
+                ],
+                'Layanan': [
+                    [
+                        'Memahami standar keunggulan layanan (service excellence), indikator kepuasan/loyalitas nasabah (CSAT/NPS), dan tata kelola operasional layanan unit.',
+                        'Menguasai kebijakan operasional cabang/layanan, batas kewenangan otorisasi, manajemen risiko operasional, dan sinergi layanan-bisnis.'
+                    ],
+                    [
+                        'Memiliki pengalaman manajerial dalam memimpin operasi layanan nasabah, membina tim frontliner, serta menangani eskalasi keluhan tingkat tinggi.',
+                        'Mampu membangun budaya pelayanan berorientasi nasabah (customer-centric) sekaligus menegakkan disiplin kepatuhan operasional secara konsisten.'
+                    ],
+                    [
+                        'Menerapkan pemantauan mutu layanan end-to-end, pengawasan kepatuhan transaksi harian, serta coaching berbasis observasi langsung di area layanan.',
+                        'Mampu mengintegrasikan kualitas layanan prima dengan efektivitas referral bisnis dan edukasi pemanfaatan kanal digital nasabah.'
+                    ],
+                    [
+                        'Mampu merencanakan kapasitas personel layanan, pengembangan kompetensi frontliner, dan program peningkatan pengalaman nasabah di unit kerjanya.',
+                        'Mampu menganalisis tren keluhan dan waktu tunggu transaksi untuk merumuskan perbaikan alur layanan yang terukur.'
+                    ],
+                    [
+                        'Memahami risiko fraud operasional, selisih kas/transaksi, serta risiko reputasi akibat eskalasi keluhan nasabah beserta langkah mitigasinya.',
+                        'Menunjukkan ketenangan, ketegasan, dan kepemimpinan pemulihan layanan (service recovery) yang efektif saat menghadapi situasi krisis di lapangan.'
+                    ]
+                ]
+            },
+            'Group Head': {
+                'Business': [
+                    [
+                        'Memahami sasaran kinerja bisnis skala kelompok/regional (ekspansi kredit, penghimpunan dana murah/CASA, fee-based, dan profitabilitas segmen).',
+                        'Menguasai pengelolaan portofolio lintas unit/cabang termasuk strategi segmentasi pasar, strukturisasi bisnis kompleks, dan tata kelola risiko.'
+                    ],
+                    [
+                        'Memiliki rekam jejak kepemimpinan menengah-atas dalam mengelola beberapa unit bisnis/tim manajer, mengembangkan segmen strategis, dan kemitraan utama.',
+                        'Mampu menerjemahkan arah kebijakan divisi menjadi eksekusi komersial lintas unit yang terukur dan menghasilkan pertumbuhan portofolio berkelanjutan.'
+                    ],
+                    [
+                        'Menerapkan tata kelola kinerja lintas unit berbasis scorecard/KPI, kalibrasi pipeline regional/kelompok, dan supervisi produktivitas para manajer.',
+                        'Menjaga keselarasan antara akselerasi ekspansi bisnis lintas tim dengan kualitas aset, efisiensi biaya dana, dan kepatuhan regulasi.'
+                    ],
+                    [
+                        'Mampu merumuskan rencana bisnis kelompok/regional, strategi penetrasi ekosistem industri/institusi, serta optimalisasi sinergi lintas segmen.',
+                        'Mampu mengarahkan penyesuaian strategi pasar secara lincah berdasarkan analisis tren kompetisi, potensi wilayah, dan perilaku nasabah.'
+                    ],
+                    [
+                        'Memahami risiko portofolio lintas unit (risiko konsentrasi sektor/debitur, tren pemburukan kualitas kredit, dan tekanan margin) beserta mitigasinya.',
+                        'Menunjukkan kematangan kepemimpinan dalam mengarahkan para manajer, menyelesaikan hambatan bisnis lintas fungsi, dan menjaga daya saing kelompok.'
+                    ]
+                ],
+                'Business Support': [
+                    [
+                        'Memahami peran strategis kelompok pendukung dalam menjamin keandalan arsitektur proses, kepatuhan regulasi, dan efektivitas dukungan bisnis.',
+                        'Menguasai lanskap regulasi perbankan nasional, prinsip tata kelola (GCG & manajemen risiko), serta keterkaitan program kelompok dengan RBB.'
+                    ],
+                    [
+                        'Memiliki rekam jejak kepemimpinan dalam mengelola beberapa fungsi/manajer pendukung, memimpin inisiatif transformasi, dan mengelola stakeholder lintas divisi.',
+                        'Mampu menyelaraskan kapabilitas teknis, proses, dan sumber daya lintas bagian untuk menciptakan dukungan operasional yang lincah dan terukur.'
+                    ],
+                    [
+                        'Menerapkan tata kelola kinerja berbasis indikator dampak (outcome & SLA kelompok), pengawasan mutu berlapis, dan pengambilan keputusan berbasis analitik.',
+                        'Mampu mendorong standarisasi dan otomasi proses lintas bagian guna meningkatkan efisiensi struktural dan keandalan layanan internal.'
+                    ],
+                    [
+                        'Mampu menyusun peta jalan pengembangan program kerja kelompok, perencanaan kapasitas sumber daya, dan inisiatif penyempurnaan kebijakan.',
+                        'Proaktif mengantisipasi perubahan ketentuan regulator, kebutuhan ekspansi bisnis, dan risiko operasional melalui penguatan sistem kerja.'
+                    ],
+                    [
+                        'Memahami eksposur risiko operasional, kepatuhan, hukum, maupun reputasi pada lingkup kelompoknya serta membangun sistem mitigasi berlapis.',
+                        'Menunjukkan ketajaman analisis kebijakan, ketegasan menjaga integritas tata kelola, dan efektivitas menyelesaikan eskalasi krusial antar-divisi.'
+                    ]
+                ],
+                'Layanan': [
+                    [
+                        'Memahami strategi pengelolaan kualitas layanan lintas jaringan/wilayah, indikator loyalitas nasabah (NPS/CSAT), dan kontribusi layanan pada retensi.',
+                        'Menguasai tata kelola operasional jaringan layanan, kerangka perlindungan konsumen OJK, manajemen risiko operasional, dan sinergi kanal fisik-digital.'
+                    ],
+                    [
+                        'Memiliki rekam jejak kepemimpinan dalam mengelola operasi layanan multi-unit/cabang, membina para manajer layanan, dan menangani isu layanan kritikal.',
+                        'Mampu menggerakkan konsistensi budaya service excellence dan kepatuhan operasional di seluruh titik layanan dalam lingkup koordinasinya.'
+                    ],
+                    [
+                        'Menerapkan tata kelola mutu layanan berbasis scorecard jaringan, audit kepatuhan operasional berkala, dan standarisasi pengalaman nasabah.',
+                        'Mampu mengorkestrasi integrasi layanan cabang dan kanal digital serta mengoptimalkan peran titik layanan dalam mendukung pertumbuhan bisnis.'
+                    ],
+                    [
+                        'Mampu merumuskan rencana peningkatan kapabilitas jaringan layanan, pengelolaan produktivitas SDM layanan, dan program perbaikan customer journey.',
+                        'Mampu menerjemahkan analitik suara nasabah (voice of customer) lintas unit menjadi kebijakan perbaikan layanan yang berdampak sistemik.'
+                    ],
+                    [
+                        'Memahami risiko reputasi jaringan, potensi fraud operasional berpola, serta kepatuhan perlindungan konsumen beserta kerangka mitigasinya.',
+                        'Menunjukkan kepemimpinan yang tenang, tegas, dan strategis dalam mengendalikan krisis layanan/reputasi lintas unit di lapangan.'
+                    ]
+                ]
+            },
+            'Pejabat Eksekutif': {
+                'Business': [
+                    [
+                        'Memahami arah strategis korporasi, pencapaian target bisnis skala divisi/cabang utama (dana, kredit, fee-based, dan profitabilitas/ROA), serta dinamika makroekonomi.',
+                        'Menguasai arsitektur bisnis perbankan secara komprehensif mencakup pengembangan segmen, manajemen portofolio, tata kelola risiko, dan sinergi lintas divisi.'
+                    ],
+                    [
+                        'Memiliki rekam jejak kepemimpinan eksekutif dalam menumbuhkan bisnis berskala besar, memimpin organisasi bisnis kompleks, serta membangun aliansi strategis tingkat tinggi.',
+                        'Mampu mentransformasikan wawasan industri, jejaring kelembagaan, dan praktik terbaik pasar menjadi keunggulan kompetitif dan pertumbuhan berkelanjutan.'
+                    ],
+                    [
+                        'Menerapkan tata kelola kinerja berbasis scorecard korporasi, alokasi sumber daya/modal yang efisien, dan pengawasan disiplin eksekusi di seluruh lini.',
+                        'Memastikan keselarasan antara akselerasi pertumbuhan bisnis dengan budaya manajemen risiko (risk culture) dan kepatuhan regulasi yang kokoh.'
+                    ],
+                    [
+                        'Mampu merumuskan strategi jangka menengah-panjang (RBB), inovasi model bisnis, dan ekspansi ekosistem nasabah untuk mendorong pangsa pasar.',
+                        'Mampu mengarahkan transformasi kapabilitas organisasi bisnis agar adaptif terhadap perubahan perilaku pasar, persaingan industri, dan digitalisasi perbankan.'
+                    ],
+                    [
+                        'Memahami risiko sistemik dan strategis bisnis (siklus kualitas kredit, risiko likuiditas/suku bunga, dan disrupsi pasar) beserta kerangka mitigasinya.',
+                        'Menunjukkan kematangan kepemimpinan eksekutif, ketegasan pengambilan keputusan strategis dalam situasi penuh ketidakpastian, dan daya dorong perubahan.'
+                    ]
+                ],
+                'Business Support': [
+                    [
+                        'Memahami peran strategis fungsi pendukung sebagai strategic business partner dalam menopang ketahanan institusi, efisiensi struktural, dan tata kelola korporasi.',
+                        'Menguasai lanskap regulasi perbankan nasional, standar governance/GRC, serta keterkaitan kebijakan fungsinya terhadap pencapaian Rencana Bisnis Bank.'
+                    ],
+                    [
+                        'Memiliki rekam jejak kepemimpinan eksekutif dalam merumuskan kebijakan strategis, memimpin transformasi fungsi pendukung, dan mengelola pemangku kepentingan utama.',
+                        'Mampu menyelaraskan kapabilitas organisasi, teknologi, dan tata kelola dari pengalaman sebelumnya untuk mendukung pertumbuhan bisnis bank.'
+                    ],
+                    [
+                        'Menerapkan tata kelola berbasis enterprise governance, pengukuran dampak strategis (outcome-driven), dan sinergi efektif antar-divisi.',
+                        'Mampu mendorong pemanfaatan analitik tingkat lanjut dan otomasi proses guna menciptakan keunggulan operasional yang lincah dan akuntabel.'
+                    ],
+                    [
+                        'Mampu merancang cetak biru (blueprint) kebijakan, peta jalan transformasi fungsi pendukung, dan strategi pengelolaan sumber daya jangka panjang.',
+                        'Proaktif mengantisipasi perubahan regulasi, risiko industri, dan kebutuhan ekspansi korporasi melalui perumusan kerangka kerja yang visioner.'
+                    ],
+                    [
+                        'Memahami eksposur risiko korporasi (kepatuhan, operasional, reputasi, maupun keberlanjutan bisnis) dan membangun sistem pengendalian lini kedua/ketiga yang tangguh.',
+                        'Menunjukkan integritas tinggi, ketajaman pertimbangan strategis, dan ketenangan dalam menangani isu krusial tingkat korporasi maupun regulator.'
+                    ]
+                ],
+                'Layanan': [
+                    [
+                        'Memahami strategi pengalaman nasabah (customer experience) tingkat korporasi, standar layanan industri perbankan, dan kontribusi layanan terhadap retensi serta profitabilitas.',
+                        'Menguasai tata kelola jaringan layanan omnichannel (cabang dan digital), kerangka perlindungan konsumen OJK, serta sinergi layanan-bisnis.'
+                    ],
+                    [
+                        'Memiliki rekam jejak kepemimpinan eksekutif dalam mengelola jaringan layanan skala luas, memimpin transformasi budaya layanan, dan membangun kepuasan nasabah.',
+                        'Mampu mengadopsi praktik terbaik industri layanan finansial untuk meningkatkan daya saing dan persepsi merek bank di mata publik.'
+                    ],
+                    [
+                        'Menerapkan tata kelola mutu layanan berbasis indikator strategis (NPS, CSAT, SLA jaringan), standarisasi proses, dan pengawasan risiko operasional layanan.',
+                        'Mampu mengorkestrasi integrasi layanan tatap muka dan kanal digital sehingga menciptakan perjalanan nasabah (customer journey) yang mulus dan aman.'
+                    ],
+                    [
+                        'Mampu merumuskan cetak biru transformasi layanan, strategi peningkatan kapabilitas SDM layanan, dan inovasi model operasional cabang masa depan.',
+                        'Mampu menerjemahkan analitik suara nasabah (voice of customer) menjadi kebijakan strategis yang meningkatkan loyalitas dan nilai seumur hidup nasabah.'
+                    ],
+                    [
+                        'Memahami risiko reputasi korporasi, fraud layanan berskala luas, serta kepatuhan perlindungan konsumen beserta sistem mitigasi dan manajemen krisisnya.',
+                        'Menunjukkan kepemimpinan eksekutif yang visioner, tenang dalam penanganan krisis reputasi/layanan, dan konsisten menggerakkan budaya service excellence.'
+                    ]
+                ]
+            }
+        };
+
+        function getIndikatorListAktif() {
+            const level = document.getElementById('level_jabatan_technical').value;
+            const rumpun = document.getElementById('kategori_sasaran_jabatan').value;
+            if (!level || !rumpun || !NARASI_TECHNICAL_MATRIX[level] || !NARASI_TECHNICAL_MATRIX[level][rumpun]) {
+                return null;
+            }
+            const narasiPairs = NARASI_TECHNICAL_MATRIX[level][rumpun];
+            return SASARAN_META.map((meta, idx) => ({
+                hiddenName: meta.hiddenName,
+                nama: meta.nama,
+                indikator: [
+                    { name: meta.keys[0], teks: narasiPairs[idx][0] },
+                    { name: meta.keys[1], teks: narasiPairs[idx][1] }
+                ]
+            }));
+        }
+
+        // ==============================================================
+        // 2. MATRIKS PENILAIAN LAINNYA (2 ASPEK x 2 INDIKATOR = 4 INDIKATOR)
+        // ==============================================================
+        const MATRIKS_LAINNYA_AKHIR = [
+            {
+                hiddenName: 'skala_lain_kesiapan',
+                nama: 'Kesiapan Kompetensi Diri',
+                indikator: [
+                    { name: 'skala_lain_1_1', teks: 'Menunjukkan kematangan profesional, kemandirian belajar, serta kesadaran diri terhadap kekuatan dan area pengembangan pribadi.' },
+                    { name: 'skala_lain_1_2', teks: 'Memiliki ketahanan mental (adaptability & resilience) dan kesiapan mengambil tanggung jawab penuh sejak hari pertama bekerja.' }
+                ]
+            },
+            {
+                hiddenName: 'skala_lain_komitmen',
+                nama: 'Komitmen Bergabung',
+                indikator: [
+                    { name: 'skala_lain_2_1', teks: 'Menunjukkan motivasi intrinsik yang kuat dan keselarasan tujuan karir jangka panjang untuk bertumbuh bersama bank bjb.' },
+                    { name: 'skala_lain_2_2', teks: 'Menyatakan kesediaan penuh terhadap ketentuan hubungan kerja, jadwal mulai bergabung (join date), serta penempatan di wilayah kerja yang ditetapkan.' }
+                ]
+            }
+        ];
+
+        // ==============================================================
+        // 3. MODE DATA DIRI (OPSI 1: DASHBOARD PROFIL vs OPSI 2: FORM BAKU)
+        // ==============================================================
+        let modeDataDiri = 'eksisting';
+        let daftarKandidatDB = [];
+        let isLoadingKandidat = false;
+        let selectedKandidatObj = null;
+        let fotoBaruBase64 = '';
+        let ktpBaruBase64 = '';
+        let dokumentasiInterviewBase64 = '';
+
+        function setModeDataDiri(mode) {
+            modeDataDiri = mode;
+            document.getElementById('sumber_data_kandidat').value = mode;
+
+            const btnEks = document.getElementById('btnModeEksisting');
+            const btnBaru = document.getElementById('btnModeBaru');
+            const panelEks = document.getElementById('panelDataEksisting');
+            const panelBaru = document.getElementById('panelDataBaru');
+
+            if (mode === 'eksisting') {
+                btnEks.className = 'flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-[12px] font-bold bg-white text-apple-blue shadow-sm transition-all cursor-pointer';
+                btnBaru.className = 'flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-[12px] font-semibold text-slate-600 hover:text-slate-900 transition-all cursor-pointer';
+                panelEks.classList.remove('hidden');
+                panelBaru.classList.add('hidden');
+                if (selectedKandidatObj) {
+                    const idx = daftarKandidatDB.indexOf(selectedKandidatObj);
+                    if (idx >= 0) pilihKandidatDariDropdown(idx);
+                } else {
+                    kosongkanHiddenBiodata();
+                }
+            } else {
+                btnBaru.className = 'flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-[12px] font-bold bg-white text-apple-blue shadow-sm transition-all cursor-pointer';
+                btnEks.className = 'flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-[12px] font-semibold text-slate-600 hover:text-slate-900 transition-all cursor-pointer';
+                panelBaru.classList.remove('hidden');
+                panelEks.classList.add('hidden');
+                document.getElementById('badge_ref_awal_header').classList.add('hidden');
+                document.getElementById('ref_interview_awal').value = 'DATA-BARU';
+                document.getElementById('existing_link_foto').value = '';
+                document.getElementById('existing_link_ktp').value = '';
+                syncDataBaruKeHidden();
+            }
+        }
+
+        function kosongkanHiddenBiodata() {
+            ['ref_interview_awal', 'nama_program', 'posisi_lamaran', 'status_kerja', 'nik', 'nama',
+             'jenis_kelamin', 'tanggal_lahir', 'usia', 'domisili', 'no_hp', 'tinggi_badan',
+             'berat_badan', 'status_tinggi', 'imt_nilai', 'imt_status', 'pendidikan',
+             'institusi', 'jurusan', 'existing_link_foto', 'existing_link_ktp'].forEach(id => {
+                document.getElementById(id).value = '';
+            });
+        }
+
+        function updateBaruNikCounter() {
+            const val = document.getElementById('baru_nik').value || '';
+            const cEl = document.getElementById('baru_nik_counter');
+            cEl.textContent = `${val.length}/16`;
+            cEl.className = val.length === 16
+                ? 'absolute right-4 top-1/2 -translate-y-1/2 text-[11px] font-mono font-bold text-emerald-600 pointer-events-none'
+                : 'absolute right-4 top-1/2 -translate-y-1/2 text-[11px] font-mono font-semibold text-slate-400 pointer-events-none';
+        }
+
+        function updateBaruImtCard(jk, tbRaw, bbRaw, posturInfo) {
+            const tb = parseFloat(tbRaw);
+            const bb = parseFloat(bbRaw);
+            const card = document.getElementById('baru_imt_notif_card');
+            if ((!tb || tb <= 0) && (!bb || bb <= 0)) {
+                card.classList.add('hidden');
+                return;
+            }
+            card.classList.remove('hidden');
+
+            const icon = document.getElementById('baru_imt_badge_icon');
+            const label = document.getElementById('baru_imt_status_label');
+            const tinggiTag = document.getElementById('baru_tinggi_tag');
+            const imtTag = document.getElementById('baru_imt_tag');
+            const fb = document.getElementById('baru_imt_feedback_text');
+
+            if (posturInfo.statusTinggi) {
+                tinggiTag.classList.remove('hidden');
+                const ok = posturInfo.statusTinggi.startsWith('Memenuhi');
+                tinggiTag.textContent = posturInfo.statusTinggi;
+                tinggiTag.className = ok
+                    ? 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700'
+                    : 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-rose-500/15 text-rose-700';
+            } else {
+                tinggiTag.classList.add('hidden');
+            }
+
+            if (posturInfo.imtNilai) {
+                imtTag.classList.remove('hidden');
+                imtTag.textContent = `IMT ${posturInfo.imtNilai} · ${posturInfo.imtStatus}`;
+                const ideal = posturInfo.imtStatus === 'Normal / Ideal';
+                imtTag.className = ideal
+                    ? 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700'
+                    : 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-800';
+            } else {
+                imtTag.classList.add('hidden');
+            }
+
+            if (posturInfo.statusTinggi.startsWith('Tidak Memenuhi')) {
+                card.className = 'rounded-2xl border border-rose-300/80 bg-rose-50/80 p-4 backdrop-blur-md text-rose-900';
+                icon.className = 'w-6 h-6 shrink-0 rounded-full bg-rose-500 text-white flex items-center justify-center text-[13px] font-bold';
+                icon.textContent = '!';
+                label.textContent = 'Tinggi Badan Belum Memenuhi Standar Minimum';
+                fb.textContent = `Standar minimum tinggi badan: Pria ≥ 165 cm, Wanita ≥ 155 cm.`;
+            } else if (posturInfo.imtStatus === 'Normal / Ideal') {
+                card.className = 'rounded-2xl border border-emerald-300/80 bg-emerald-50/80 p-4 backdrop-blur-md text-emerald-900';
+                icon.className = 'w-6 h-6 shrink-0 rounded-full bg-emerald-500 text-white flex items-center justify-center text-[13px] font-bold';
+                icon.textContent = '✓';
+                label.textContent = 'Postur Tinggi Badan & IMT Proporsional (Ideal)';
+                fb.textContent = `IMT berada pada rentang ideal (18.5 – 24.9).`;
+            } else {
+                card.className = 'rounded-2xl border border-blue-200/80 bg-blue-50/70 p-4 backdrop-blur-md text-slate-800';
+                icon.className = 'w-6 h-6 shrink-0 rounded-full bg-apple-blue text-white flex items-center justify-center text-[13px] font-bold';
+                icon.textContent = 'i';
+                label.textContent = posturInfo.imtStatus ? `Catatan Postur: ${posturInfo.imtStatus}` : 'Kalkulasi Postur Bertahap';
+                fb.textContent = 'Lengkapi Jenis Kelamin, Tinggi Badan, dan Berat Badan untuk hasil evaluasi lengkap.';
+            }
+        }
+
+        function syncDataBaruKeHidden() {
+            if (modeDataDiri !== 'baru') return;
+
+            const prog = document.getElementById('baru_nama_program').value.trim();
+            const pos = document.getElementById('baru_posisi_lamaran').value.trim();
+            const skema = document.getElementById('baru_status_kerja').value;
+            const nik = document.getElementById('baru_nik').value.trim();
+            const nama = document.getElementById('baru_nama').value.trim();
+            const jk = document.getElementById('baru_jenis_kelamin').value;
+            const tgl = document.getElementById('baru_tanggal_lahir').value;
+            const dom = document.getElementById('baru_domisili').value.trim();
+            const hp = document.getElementById('baru_no_hp').value.trim();
+            const tb = document.getElementById('baru_tinggi_badan').value;
+            const bb = document.getElementById('baru_berat_badan').value;
+            const pend = document.getElementById('baru_pendidikan').value;
+            const inst = document.getElementById('baru_institusi').value.trim();
+            const jur = document.getElementById('baru_jurusan').value.trim();
+
+            const usiaStr = hitungUsiaStr(tgl);
+            document.getElementById('baru_usia_disp').value = usiaStr || '';
+
+            const posturInfo = hitungPosturImtObj(jk, tb, bb);
+            updateBaruImtCard(jk, tb, bb, posturInfo);
+
+            document.getElementById('ref_interview_awal').value = 'DATA-BARU';
+            document.getElementById('nama_program').value = prog;
+            document.getElementById('posisi_lamaran').value = pos;
+            document.getElementById('status_kerja').value = skema;
+            document.getElementById('nik').value = nik;
+            document.getElementById('nama').value = nama;
+            document.getElementById('jenis_kelamin').value = jk;
+            document.getElementById('tanggal_lahir').value = tgl;
+            document.getElementById('usia').value = usiaStr;
+            document.getElementById('domisili').value = dom;
+            document.getElementById('no_hp').value = hp;
+            document.getElementById('tinggi_badan').value = tb;
+            document.getElementById('berat_badan').value = bb;
+            document.getElementById('status_tinggi').value = posturInfo.statusTinggi;
+            document.getElementById('imt_nilai').value = posturInfo.imtNilai;
+            document.getElementById('imt_status').value = posturInfo.imtStatus;
+            document.getElementById('pendidikan').value = pend;
+            document.getElementById('institusi').value = inst;
+            document.getElementById('jurusan').value = jur;
+
+            updateNarasiOtomatis(false, false, false);
+        }
+
+        function handleUploadLampiranBaru(jenis, inputEl) {
+            const file = inputEl.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                if (jenis === 'foto') {
+                    fotoBaruBase64 = ev.target.result;
+                    document.getElementById('preview_foto_baru').src = ev.target.result;
+                    document.getElementById('preview_foto_baru').classList.remove('hidden');
+                    document.getElementById('label_foto_baru').classList.add('hidden');
+                } else {
+                    ktpBaruBase64 = ev.target.result;
+                    document.getElementById('preview_ktp_baru').src = ev.target.result;
+                    document.getElementById('preview_ktp_baru').classList.remove('hidden');
+                    document.getElementById('label_ktp_baru').classList.add('hidden');
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // ==============================================================
+        // 3B. SEARCHABLE DROPDOWN KANDIDAT EKSISTING -> DASHBOARD PROFIL
+        // ==============================================================
+        async function muatSemuaKandidatDropdown(forceOpen = false) {
+            const listEl = document.getElementById('dropdownListKandidat');
+            isLoadingKandidat = true;
+            if (forceOpen) {
+                listEl.classList.remove('hidden');
+                listEl.innerHTML = `<div class="p-4 text-center text-[13px] text-slate-500">Memuat daftar kandidat dari database Interview Awal...</div>`;
+            }
+
+            try {
+                const res = await fetch(`${scriptURL}?action=searchCandidate&q=`);
+                const json = await res.json();
+                if (json.status === 'success' && Array.isArray(json.candidates)) {
+                    daftarKandidatDB = json.candidates;
+                    renderDropdownKandidat(daftarKandidatDB);
+                } else {
+                    throw new Error(json.message || 'Gagal memuat daftar kandidat');
+                }
+            } catch (err) {
+                if (forceOpen) {
+                    listEl.innerHTML = `<div class="p-4 text-center text-[12px] text-rose-600">Tidak dapat memuat daftar kandidat. Periksa koneksi atau konfigurasi scriptURL.</div>`;
+                }
+            } finally {
+                isLoadingKandidat = false;
+            }
+        }
+
+        function bukaDropdownKandidat() {
+            const listEl = document.getElementById('dropdownListKandidat');
+            listEl.classList.remove('hidden');
+            if (daftarKandidatDB.length === 0 && !isLoadingKandidat) {
+                muatSemuaKandidatDropdown(true);
+            } else {
+                filterDropdownKandidat();
+            }
+        }
+
+        function toggleDropdownKandidat() {
+            const listEl = document.getElementById('dropdownListKandidat');
+            if (listEl.classList.contains('hidden')) {
+                bukaDropdownKandidat();
+            } else {
+                listEl.classList.add('hidden');
+            }
+        }
+
+        function filterDropdownKandidat() {
+            const kw = (document.getElementById('searchDropdownKandidat').value || '').trim().toLowerCase();
+            const listEl = document.getElementById('dropdownListKandidat');
+            listEl.classList.remove('hidden');
+
+            if (isLoadingKandidat) return;
+
+            const filtered = daftarKandidatDB.filter(c => {
+                if (!kw) return true;
+                return (c.nama || '').toLowerCase().includes(kw) ||
+                       (c.nik || '').toLowerCase().includes(kw) ||
+                       (c.ref_awal || '').toLowerCase().includes(kw) ||
+                       (c.posisi_lamaran || '').toLowerCase().includes(kw);
+            });
+
+            renderDropdownKandidat(filtered);
+        }
+
+        function renderDropdownKandidat(items) {
+            const listEl = document.getElementById('dropdownListKandidat');
+            if (!items || items.length === 0) {
+                listEl.innerHTML = `
+                    <div class="p-4 text-center text-[13px] text-slate-500">
+                        Kandidat tidak ditemukan. Anda dapat beralih ke opsi <b>"2. Isi Manual"</b> di kanan atas.
+                    </div>`;
+                return;
+            }
+
+            listEl.innerHTML = items.map((c) => {
+                const origIdx = daftarKandidatDB.indexOf(c);
+                return `
+                    <button type="button" onclick="pilihKandidatDariDropdown(${origIdx})"
+                        class="w-full text-left px-4 py-3 hover:bg-apple-blue/[0.08] transition-colors flex items-center justify-between gap-3 cursor-pointer">
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-2">
+                                <span class="text-[11px] font-mono font-bold text-apple-blue bg-apple-blue/10 px-2 py-0.5 rounded">${c.ref_awal || '-'}</span>
+                                <span class="text-[14px] font-bold text-slate-900 truncate">${c.nama}</span>
+                            </div>
+                            <div class="text-[11px] text-slate-500 mt-0.5 truncate">
+                                NIK: <span class="font-mono">${c.nik}</span> · ${c.posisi_lamaran || '-'} (${c.nama_program || '-'})
+                            </div>
+                        </div>
+                        <span class="text-[11px] font-bold text-emerald-700 bg-emerald-500/10 border border-emerald-200 px-2.5 py-1 rounded-xl shrink-0">
+                            Pilih ↵
+                        </span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function getInitials(nameStr) {
+            if (!nameStr) return 'KD';
+            const parts = nameStr.trim().split(/\s+/);
+            return parts.length >= 2
+                ? (parts[0][0] + parts[1][0]).toUpperCase()
+                : nameStr.slice(0, 2).toUpperCase();
+        }
+
+        function formatWaUrl(phoneStr) {
+            if (!phoneStr) return '';
+            let clean = phoneStr.replace(/\D/g, '');
+            if (clean.startsWith('0')) clean = '62' + clean.slice(1);
+            return clean ? `https://wa.me/${clean}` : '';
+        }
+
+        function pilihKandidatDariDropdown(idx) {
+            const c = daftarKandidatDB[idx];
+            if (!c) return;
+            selectedKandidatObj = c;
+
+            document.getElementById('searchDropdownKandidat').value = `${c.nama} (${c.ref_awal || c.nik})`;
+            document.getElementById('btnClearPilihanKandidat').classList.remove('hidden');
+            document.getElementById('dropdownListKandidat').classList.add('hidden');
+
+            document.getElementById('ref_interview_awal').value = c.ref_awal || '';
+            document.getElementById('nama_program').value = c.nama_program || '';
+            document.getElementById('posisi_lamaran').value = c.posisi_lamaran || '';
+            document.getElementById('status_kerja').value = c.status_kerja || '';
+            document.getElementById('nik').value = c.nik || '';
+            document.getElementById('nama').value = c.nama || '';
+            document.getElementById('jenis_kelamin').value = c.jenis_kelamin || '';
+            document.getElementById('tanggal_lahir').value = c.tanggal_lahir || '';
+            document.getElementById('domisili').value = c.domisili || '';
+            document.getElementById('no_hp').value = c.no_hp || '';
+            document.getElementById('tinggi_badan').value = c.tinggi_badan || '';
+            document.getElementById('berat_badan').value = c.berat_badan || '';
+            document.getElementById('pendidikan').value = c.pendidikan || '';
+            document.getElementById('institusi').value = c.institusi || '';
+            document.getElementById('jurusan').value = c.jurusan || '';
+            document.getElementById('existing_link_foto').value = c.link_foto || '';
+            document.getElementById('existing_link_ktp').value = c.link_ktp || '';
+
+            const usiaStr = c.usia || hitungUsiaStr(c.tanggal_lahir);
+            document.getElementById('usia').value = usiaStr;
+
+            const posturInfo = hitungPosturImtObj(c.jenis_kelamin, c.tinggi_badan, c.berat_badan);
+            document.getElementById('status_tinggi').value = posturInfo.statusTinggi;
+            document.getElementById('imt_nilai').value = posturInfo.imtNilai;
+            document.getElementById('imt_status').value = posturInfo.imtStatus;
+
+            const jabFinalEl = document.getElementById('jabatan_final');
+            const penempatanFinalEl = document.getElementById('penempatan_final');
+            if (!jabFinalEl.value) jabFinalEl.value = c.proyeksi_awal || c.posisi_lamaran || '';
+            if (!penempatanFinalEl.value) penempatanFinalEl.value = c.penempatan_awal || '';
+
+            if (c.ref_awal) {
+                document.getElementById('badge_ref_awal_header').classList.remove('hidden');
+                document.getElementById('label_ref_awal_header').textContent = c.ref_awal;
+            }
+
+            // Populate Dashboard Profil Kandidat
+            document.getElementById('disp_ref_awal').textContent = `Ref Awal: ${c.ref_awal || '-'}`;
+            document.getElementById('disp_rekom_awal').textContent = `Rekom Awal: ${c.rekomendasi_awal || '-'}`;
+            document.getElementById('disp_nama').textContent = c.nama || '-';
+            document.getElementById('disp_nik').textContent = `NIK: ${c.nik || '-'}`;
+            document.getElementById('disp_avatar_initials').textContent = getInitials(c.nama);
+
+            const avatarImg = document.getElementById('disp_avatar_img');
+            const avatarInit = document.getElementById('disp_avatar_initials');
+            if (c.link_foto && (c.link_foto.startsWith('http') || c.link_foto.startsWith('data:'))) {
+                avatarImg.src = c.link_foto;
+                avatarImg.classList.remove('hidden');
+                avatarInit.classList.add('hidden');
+            } else {
+                avatarImg.classList.add('hidden');
+                avatarInit.classList.remove('hidden');
+            }
+
+            // Metric Highlights
+            document.getElementById('disp_metric_posisi').textContent = c.posisi_lamaran || '-';
+            document.getElementById('disp_metric_skema').textContent = c.status_kerja || '-';
+            document.getElementById('disp_metric_usia').textContent = `${c.jenis_kelamin || '-'} · ${usiaStr || '-'}`;
+            document.getElementById('disp_metric_imt').textContent = posturInfo.imtNilai
+                ? `${posturInfo.imtNilai} (${posturInfo.imtStatus})`
+                : '-';
+
+            // Detail Cards
+            document.getElementById('disp_program').textContent = c.nama_program || '-';
+            document.getElementById('disp_pendidikan_jurusan').textContent = `${c.pendidikan || '-'} · ${c.jurusan || '-'}`;
+            document.getElementById('disp_institusi').textContent = c.institusi || '-';
+            document.getElementById('disp_domisili').textContent = c.domisili || '-';
+            document.getElementById('disp_tgl_lahir').textContent = `Tgl Lahir: ${c.tanggal_lahir || '-'}`;
+            document.getElementById('disp_no_hp').textContent = `HP/WA: ${c.no_hp || '-'}`;
+            document.getElementById('disp_postur').textContent = `TB ${c.tinggi_badan || '-'} cm · BB ${c.berat_badan || '-'} kg`;
+
+            // Action Links
+            const waBtn = document.getElementById('disp_btn_wa');
+            const waUrl = formatWaUrl(c.no_hp);
+            if (waUrl) { waBtn.href = waUrl; waBtn.classList.remove('hidden'); }
+            else { waBtn.classList.add('hidden'); }
+
+            const linkFotoEl = document.getElementById('disp_link_foto');
+            const linkKtpEl = document.getElementById('disp_link_ktp');
+            if (c.link_foto) { linkFotoEl.href = c.link_foto; linkFotoEl.classList.remove('hidden'); }
+            else { linkFotoEl.classList.add('hidden'); }
+            if (c.link_ktp) { linkKtpEl.href = c.link_ktp; linkKtpEl.classList.remove('hidden'); }
+            else { linkKtpEl.classList.add('hidden'); }
+
+            document.getElementById('placeholderBelumPilihKandidat').classList.add('hidden');
+            document.getElementById('cardBiodataAutoGenerated').classList.remove('hidden');
+
+            updateNarasiOtomatis(false, false, false);
+        }
+
+        function resetPilihanKandidat() {
+            selectedKandidatObj = null;
+            document.getElementById('searchDropdownKandidat').value = '';
+            document.getElementById('btnClearPilihanKandidat').classList.add('hidden');
+            document.getElementById('badge_ref_awal_header').classList.add('hidden');
+            document.getElementById('cardBiodataAutoGenerated').classList.add('hidden');
+            document.getElementById('placeholderBelumPilihKandidat').classList.remove('hidden');
+            kosongkanHiddenBiodata();
+            bukaDropdownKandidat();
+        }
+
+        document.addEventListener('click', (e) => {
+            const wrapper = document.getElementById('dropdownKandidatWrapper');
+            if (wrapper && !wrapper.contains(e.target)) {
+                document.getElementById('dropdownListKandidat').classList.add('hidden');
+            }
+        });
+
+        function hitungUsiaStr(tglStr) {
+            if (!tglStr) return '';
+            const b = new Date(tglStr);
+            const now = new Date();
+            if (isNaN(b.getTime())) return '';
+            let y = now.getFullYear() - b.getFullYear();
+            let m = now.getMonth() - b.getMonth();
+            if (now.getDate() < b.getDate()) m--;
+            if (m < 0) { y--; m += 12; }
+            return `${y} Tahun ${m} Bulan`;
+        }
+
+        function hitungPosturImtObj(jk, tbRaw, bbRaw) {
+            const tb = parseFloat(tbRaw);
+            const bb = parseFloat(bbRaw);
+            let statusTinggi = '';
+            let imtNilai = '';
+            let imtStatus = '';
+
+            if (tb > 0 && jk) {
+                const minTb = jk === 'Pria' ? 165 : 155;
+                statusTinggi = tb >= minTb ? `Memenuhi (${tb} cm >= ${minTb} cm)` : `Tidak Memenuhi (${tb} cm < ${minTb} cm)`;
+            }
+            if (tb > 0 && bb > 0) {
+                const imt = bb / Math.pow(tb / 100, 2);
+                imtNilai = imt.toFixed(1);
+                imtStatus = imt < 18.5 ? 'Underweight' : (imt <= 24.9 ? 'Normal / Ideal' : (imt <= 29.9 ? 'Overweight' : 'Obesitas'));
+            }
+            return { statusTinggi, imtNilai, imtStatus };
+        }
+
+        // ==============================================================
+        // 4. UPLOAD DOKUMENTASI INTERVIEW (BAGIAN 4)
+        // ==============================================================
+        function handleUploadDokumentasi(inputEl) {
+            const file = inputEl.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                dokumentasiInterviewBase64 = ev.target.result;
+                document.getElementById('previewDokumentasi').src = ev.target.result;
+                document.getElementById('previewDokumentasi').classList.remove('hidden');
+                document.getElementById('placeholderDokumentasi').classList.add('hidden');
+                document.getElementById('btnHapusDokumentasi').classList.remove('hidden');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function hapusDokumentasiInterview() {
+            dokumentasiInterviewBase64 = '';
+            document.getElementById('file_dokumentasi_interview').value = '';
+            document.getElementById('previewDokumentasi').src = '';
+            document.getElementById('previewDokumentasi').classList.add('hidden');
+            document.getElementById('placeholderDokumentasi').classList.remove('hidden');
+            document.getElementById('btnHapusDokumentasi').classList.add('hidden');
+        }
+
+        // ==============================================================
+        // 5. RENDER INDIKATOR PENILAIAN & KALKULASI INTERNAL
+        // ==============================================================
+        function createScorePillHTML(radioName) {
+            let optionsHtml = '';
+            for (let v = 0; v <= 5; v++) {
+                optionsHtml += `<label><input type="radio" name="${radioName}" value="${v}" ${v === 0 ? 'required' : ''} class="sr-only"><span>${v}</span></label>`;
+            }
+            return `
+                <div class="score-pill-group self-start sm:self-auto shrink-0">
+                    <div class="score-pill-thumb"></div>
+                    ${optionsHtml}
+                </div>`;
+        }
+
+        const PLACEHOLDER_TECHNICAL_HTML = `
+            <div class="rounded-2xl border border-dashed border-slate-300/90 bg-white/35 p-5 text-center">
+                <p class="text-[13px] font-semibold text-slate-700">Pilih Level Jabatan dan Bidang Jabatan di atas terlebih dahulu</p>
+                <p class="text-[11px] text-slate-500 mt-1">Daftar penilaian akan menyesuaikan konteks sasaran jabatan yang dipilih.</p>
+            </div>`;
+
+        function pilihLevelJabatan(level) {
+            const el = document.getElementById('level_jabatan_technical');
+            if (el.value !== level) el.value = level;
+            renderIndikatorTechnical();
+        }
+
+        function pilihRumpunJabatan(rumpun) {
+            const el = document.getElementById('kategori_sasaran_jabatan');
+            if (el.value !== rumpun) el.value = rumpun;
+            renderIndikatorTechnical();
+        }
+
+        function renderIndikatorTechnical() {
+            const daftarAktif = getIndikatorListAktif();
+            const container = document.getElementById('container_penilaian_technical');
+            if (!daftarAktif) {
+                container.innerHTML = PLACEHOLDER_TECHNICAL_HTML;
+                hitungSkorAkhir();
+                return;
+            }
+
+            // Simpan nilai skor yang sudah terisi sebelumnya jika user mengganti level/bidang
+            const prevScores = {};
+            container.querySelectorAll('input[type="radio"]:checked').forEach(inp => {
+                prevScores[inp.name] = inp.value;
+            });
+
+            container.innerHTML = daftarAktif.map((sasaran, idx) => `
+                <div class="bg-white/45 backdrop-blur-md rounded-2xl border border-white/75 overflow-hidden shadow-sm">
+                    <div class="px-4 py-2.5 bg-apple-blue/[0.08] border-b border-white/70 flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="w-5 h-5 rounded-md bg-apple-blue text-white text-[11px] font-bold flex items-center justify-center shrink-0">${idx + 1}</span>
+                            <span class="text-[13px] font-bold text-slate-900">${sasaran.nama}</span>
+                        </div>
+                        <span id="badge_tech_sasaran_${idx}" class="text-[11px] font-mono font-bold text-apple-blue bg-white/90 border border-blue-200/80 px-2.5 py-0.5 rounded-full">
+                            Total: 0/10 (0.00)
+                        </span>
+                    </div>
+                    <div class="divide-y divide-white/60">
+                        ${sasaran.indikator.map((ind, subIdx) => `
+                            <div class="px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-white/35 transition-colors">
+                                <div class="flex items-start gap-2.5 pr-1">
+                                    <span class="text-[11px] font-mono font-bold text-apple-blue bg-apple-blue/10 px-1.5 py-0.5 rounded mt-0.5 shrink-0">${idx + 1}.${subIdx + 1}</span>
+                                    <p class="text-[13px] text-slate-700 leading-snug">${ind.teks}</p>
+                                </div>
+                                ${createScorePillHTML(ind.name)}
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+
+            Object.entries(prevScores).forEach(([name, val]) => {
+                const radio = container.querySelector(`input[name="${name}"][value="${val}"]`);
+                if (radio) {
+                    radio.checked = true;
+                    const group = radio.closest('.score-pill-group');
+                    const thumb = group.querySelector('.score-pill-thumb');
+                    const vInt = parseInt(val, 10);
+                    group.classList.add('has-selection');
+                    group.classList.toggle('is-zero', vInt === 0);
+                    thumb.style.transform = `translateX(${vInt * 2}rem)`;
+                }
+            });
+
+            hitungSkorAkhir();
+        }
+
+        function renderIndikatorLainnya() {
+            const container = document.getElementById('container_penilaian_lainnya');
+            container.innerHTML = MATRIKS_LAINNYA_AKHIR.map((aspek, idx) => `
+                <div class="bg-white/45 backdrop-blur-md rounded-2xl border border-white/75 overflow-hidden shadow-sm">
+                    <div class="px-4 py-2.5 bg-emerald-500/[0.08] border-b border-white/70 flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="w-5 h-5 rounded-md bg-emerald-600 text-white text-[11px] font-bold flex items-center justify-center shrink-0">L${idx + 1}</span>
+                            <span class="text-[13px] font-bold text-slate-900">${aspek.nama}</span>
+                        </div>
+                        <span id="badge_lain_aspek_${idx}" class="text-[11px] font-mono font-bold text-emerald-700 bg-white/90 border border-emerald-200/80 px-2.5 py-0.5 rounded-full">
+                            Total: 0/10 (0.00)
+                        </span>
+                    </div>
+                    <div class="divide-y divide-white/60">
+                        ${aspek.indikator.map((ind, subIdx) => `
+                            <div class="px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-white/35 transition-colors">
+                                <div class="flex items-start gap-2.5 pr-1">
+                                    <span class="text-[11px] font-mono font-bold text-emerald-700 bg-emerald-500/10 px-1.5 py-0.5 rounded mt-0.5 shrink-0">${idx + 1}.${subIdx + 1}</span>
+                                    <p class="text-[13px] text-slate-700 leading-snug">${ind.teks}</p>
+                                </div>
+                                ${createScorePillHTML(ind.name)}
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        document.addEventListener('change', (e) => {
+            if (e.target && e.target.matches('.score-pill-group input[type="radio"]')) {
+                const group = e.target.closest('.score-pill-group');
+                const thumb = group.querySelector('.score-pill-thumb');
+                const val = parseInt(e.target.value, 10);
+                group.classList.add('has-selection');
+                group.classList.toggle('is-zero', val === 0);
+                thumb.style.transform = `translateX(${val * 2}rem)`;
+                hitungSkorAkhir();
+            }
+        });
+
+        function hitungSkorAkhir() {
+            const level = document.getElementById('level_jabatan_technical').value;
+            const rumpun = document.getElementById('kategori_sasaran_jabatan').value;
+            const daftarAktif = getIndikatorListAktif();
+
+            let totalTech = 0, countTech = 0;
+            const detailTechList = [];
+
+            if (daftarAktif) {
+                daftarAktif.forEach((sasaran, sIdx) => {
+                    let sSum = 0, sCnt = 0;
+                    sasaran.indikator.forEach((ind, iIdx) => {
+                        const chk = document.querySelector(`input[name="${ind.name}"]:checked`);
+                        if (chk) {
+                            const v = parseInt(chk.value, 10);
+                            totalTech += v; countTech++; sSum += v; sCnt++;
+                            detailTechList.push(`${sasaran.nama} [${sIdx + 1}.${iIdx + 1}]: ${v}`);
+                        }
+                    });
+                    const sAvg = sCnt > 0 ? (sSum / 2) : 0;
+                    document.getElementById(sasaran.hiddenName).value = sAvg.toFixed(2);
+                    const b = document.getElementById(`badge_tech_sasaran_${sIdx}`);
+                    if (b) b.textContent = `Total: ${sSum}/10 (${sAvg.toFixed(2)})`;
+                });
+            }
+
+            const avgTech = countTech > 0 ? (totalTech / 10) : 0;
+            document.getElementById('badge_tech_total').textContent = `Total: ${totalTech}/50`;
+            document.getElementById('badge_tech_avg').textContent = `Rata-rata: ${avgTech.toFixed(2)}`;
+            document.getElementById('skor_technical').value = avgTech.toFixed(2);
+            document.getElementById('detail_technical').value = countTech > 0
+                ? `Level: ${level} | Bidang: ${rumpun} | Total: ${totalTech}/50 | Rata-rata: ${avgTech.toFixed(2)} | ${detailTechList.join(' ; ')}`
+                : '';
+
+            let totalLain = 0, countLain = 0;
+            const detailLainList = [];
+
+            MATRIKS_LAINNYA_AKHIR.forEach((aspek, aIdx) => {
+                let aSum = 0, aCnt = 0;
+                aspek.indikator.forEach((ind, iIdx) => {
+                    const chk = document.querySelector(`input[name="${ind.name}"]:checked`);
+                    if (chk) {
+                        const v = parseInt(chk.value, 10);
+                        totalLain += v; countLain++; aSum += v; aCnt++;
+                        detailLainList.push(`${aspek.nama} [${aIdx + 1}.${iIdx + 1}]: ${v}`);
+                    }
+                });
+                const aAvg = aCnt > 0 ? (aSum / 2) : 0;
+                document.getElementById(aspek.hiddenName).value = aAvg.toFixed(2);
+                const b = document.getElementById(`badge_lain_aspek_${aIdx}`);
+                if (b) b.textContent = `Total: ${aSum}/10 (${aAvg.toFixed(2)})`;
+            });
+
+            const avgLain = countLain > 0 ? (totalLain / 4) : 0;
+            document.getElementById('badge_lain_total').textContent = `Total: ${totalLain}/20`;
+            document.getElementById('badge_lain_avg').textContent = `Rata-rata: ${avgLain.toFixed(2)}`;
+            document.getElementById('skor_penilaian_lainnya').value = avgLain.toFixed(2);
+            document.getElementById('detail_penilaian_lainnya').value = countLain > 0
+                ? `Total: ${totalLain}/20 | Rata-rata: ${avgLain.toFixed(2)} | ${detailLainList.join(' ; ')}`
+                : '';
+
+            const skorAkhir = (avgTech * 0.85) + (avgLain * 0.15);
+            document.getElementById('skor_akhir').value = skorAkhir.toFixed(2);
+
+            const hasilEl = document.getElementById('hasil_akhir');
+            if (countTech === 0 && countLain === 0) {
+                hasilEl.value = '';
+                hasilEl.className = 'w-full px-4 py-4 rounded-2xl border border-white/40 bg-white/30 backdrop-blur-lg text-apple-blue font-bold cursor-not-allowed outline-none text-center text-[16px] shadow-sm';
+            } else if (skorAkhir >= 3.50) {
+                hasilEl.value = 'DISARANKAN';
+                hasilEl.className = 'w-full px-4 py-4 rounded-2xl border border-emerald-300 bg-emerald-50/85 text-emerald-700 font-bold cursor-not-allowed outline-none text-center text-[16px] shadow-sm';
+            } else if (skorAkhir >= 2.50) {
+                hasilEl.value = 'DIPERTIMBANGKAN';
+                hasilEl.className = 'w-full px-4 py-4 rounded-2xl border border-amber-300 bg-amber-50/85 text-amber-700 font-bold cursor-not-allowed outline-none text-center text-[16px] shadow-sm';
+            } else {
+                hasilEl.value = 'TIDAK DISARANKAN';
+                hasilEl.className = 'w-full px-4 py-4 rounded-2xl border border-rose-300 bg-rose-50/85 text-rose-700 font-bold cursor-not-allowed outline-none text-center text-[16px] shadow-sm';
+            }
+
+            updateNarasiOtomatis(false, false, false);
+        }
+
+        // ==============================================================
+        // 6. NARASI OTOMATIS (INTERPRETASI KUALITATIF BERCERITA)
+        // ==============================================================
+        let editedTech = false, editedLain = false, editedKonklusi = false;
+
+        function resetNarasiOtomatis(type) {
+            if (type === 'tech') editedTech = false;
+            if (type === 'lain') editedLain = false;
+            if (type === 'konklusi') editedKonklusi = false;
+            updateNarasiOtomatis(type === 'tech', type === 'lain', type === 'konklusi');
+        }
+
+        function interpretasiSkalaKualitatif(skor) {
+            if (skor <= 0) return 'belum teramati secara memadai selama sesi wawancara';
+            if (skor < 1.50) return 'masih berada pada tingkat kurang dan memerlukan pembinaan mendasar';
+            if (skor < 2.50) return 'masih cukup terbatas sehingga membutuhkan pendampingan lebih lanjut';
+            if (skor < 3.50) return 'berada pada kategori cukup baik dan memadai untuk menjalankan peran';
+            if (skor < 4.50) return 'tergolong baik dengan penguasaan yang solid dan aplikatif';
+            return 'menonjol pada tingkat sangat baik dan matang';
+        }
+
+        function interpretasiPredikatSingkat(skor) {
+            if (skor <= 0) return 'belum teramati';
+            if (skor < 1.50) return 'kurang';
+            if (skor < 2.50) return 'cukup terbatas';
+            if (skor < 3.50) return 'cukup baik';
+            if (skor < 4.50) return 'baik';
+            return 'sangat baik';
+        }
+
+        function formatDaftarAspek(arr) {
+            if (!arr || arr.length === 0) return '';
+            if (arr.length === 1) return arr[0];
+            if (arr.length === 2) return `${arr[0]} dan ${arr[1]}`;
+            return `${arr.slice(0, -1).join(', ')}, serta ${arr[arr.length - 1]}`;
+        }
+
+        function updateNarasiOtomatis(forceTech, forceLain, forceKonklusi) {
+            const level = document.getElementById('level_jabatan_technical').value;
+            const rumpun = document.getElementById('kategori_sasaran_jabatan').value;
+            const daftarAktif = getIndikatorListAktif();
+            const nama = (document.getElementById('nama').value || '').trim();
+            const subjek = nama ? `Kandidat (${nama})` : 'Kandidat';
+            const avgTech = parseFloat(document.getElementById('skor_technical').value) || 0;
+            const avgLain = parseFloat(document.getElementById('skor_penilaian_lainnya').value) || 0;
+            const skorAkhir = parseFloat(document.getElementById('skor_akhir').value) || 0;
+            const jabFinal = (document.getElementById('jabatan_final').value || '').trim();
+            const penempatanFinal = (document.getElementById('penempatan_final').value || '').trim();
+            const statusKerja = document.getElementById('status_kerja').value;
+
+            const adaTechTerisi = daftarAktif && daftarAktif.some(s =>
+                s.indikator.some(ind => document.querySelector(`input[name="${ind.name}"]:checked`))
+            );
+            const adaLainTerisi = MATRIKS_LAINNYA_AKHIR.some(a =>
+                a.indikator.some(ind => document.querySelector(`input[name="${ind.name}"]:checked`))
+            );
+
+            // 1. NARASI PENILAIAN TECHNICAL (BERCERITA TANPA ANGKA MENTAH)
+            if ((!editedTech || forceTech) && adaTechTerisi) {
+                const sasaranList = daftarAktif.map((s) => ({
+                    nama: s.nama,
+                    skor: parseFloat(document.getElementById(s.hiddenName).value) || 0
+                }));
+
+                const teramati = sasaranList.filter(item => item.skor > 0).sort((a, b) => b.skor - a.skor);
+                const belumTeramati = sasaranList.filter(item => item.skor === 0).map(item => item.nama);
+                const perluPenguatan = teramati.filter(item => item.skor < 3.0).map(item => item.nama);
+                const unggulan = teramati.filter(item => item.skor >= 3.5).slice(0, 2).map(item => item.nama);
+
+                let teksTech = `Dalam penggalian kompetensi teknis untuk peran level ${level} pada bidang ${rumpun}, kapabilitas ${subjek} secara keseluruhan ${interpretasiSkalaKualitatif(avgTech)}. `;
+
+                if (unggulan.length > 0) {
+                    const predikatTop = interpretasiPredikatSingkat(teramati[0].skor);
+                    teksTech += `Kandidat menunjukkan penguasaan yang ${predikatTop}, terutama tercermin pada aspek ${formatDaftarAspek(unggulan)}. `;
+                } else if (teramati.length > 0) {
+                    const topNames = teramati.slice(0, 2).map(i => i.nama);
+                    teksTech += `Aspek yang paling menonjol dalam pemaparannya meliputi ${formatDaftarAspek(topNames)} dengan tingkat penguasaan yang ${interpretasiPredikatSingkat(teramati[0].skor)}. `;
+                }
+
+                if (perluPenguatan.length > 0) {
+                    teksTech += `Meski demikian, pendalaman dan penguatan lebih lanjut masih diperlukan pada aspek ${formatDaftarAspek(perluPenguatan)} agar selaras dengan tuntutan target kerja. `;
+                } else if (teramati.length === sasaranList.length) {
+                    teksTech += `Dimensi sasaran jabatan teknis lainnya juga tergambar secara proporsional dan selaras dengan standar peran yang diharapkan. `;
+                }
+
+                if (belumTeramati.length > 0) {
+                    teksTech += `Sementara itu, aspek ${formatDaftarAspek(belumTeramati)} belum teramati secara mendalam selama sesi berlangsung.`;
+                }
+
+                document.getElementById('narasi_technical').value = teksTech.trim();
+            }
+
+            // 2. NARASI PENILAIAN LAINNYA (KESIAPAN DIRI & KOMITMEN BERGABUNG)
+            if ((!editedLain || forceLain) && adaLainTerisi) {
+                const sKesiapan = parseFloat(document.getElementById('skala_lain_kesiapan').value) || 0;
+                const sKomitmen = parseFloat(document.getElementById('skala_lain_komitmen').value) || 0;
+
+                const narasiKesiapan = sKesiapan === 0
+                    ? 'kesiapan kompetensi dirinya belum teramati secara memadai'
+                    : `kesiapan kompetensi dirinya dinilai ${interpretasiPredikatSingkat(sKesiapan)}`;
+                const narasiKomitmen = sKomitmen === 0
+                    ? 'komitmen bergabungnya belum tergali secara jelas'
+                    : `komitmen bergabungnya tergolong ${interpretasiPredikatSingkat(sKomitmen)}`;
+
+                let teksLain = `Ditinjau dari aspek non-teknis, profil ${subjek} secara umum ${interpretasiSkalaKualitatif(avgLain)}. `;
+                teksLain += `Selama diskusi berlangsung, ${narasiKesiapan}, sedangkan ${narasiKomitmen} dalam menyelaraskan tujuan karir, kesiapan mental, serta kesediaan mengikuti ketentuan penempatan perusahaan.`;
+
+                document.getElementById('narasi_penilaian_lainnya').value = teksLain;
+            }
+
+            // 3. KESIMPULAN INTERVIEW AKHIR (SINTESIS KUALITATIF & REKOMENDASI)
+            if ((!editedKonklusi || forceKonklusi) && (adaTechTerisi || adaLainTerisi)) {
+                const rekom = document.getElementById('hasil_akhir').value || 'DIPERTIMBANGKAN';
+                const predikatAkhir = interpretasiPredikatSingkat(skorAkhir);
+                const frasaJab = jabFinal ? ` untuk mengisi posisi ${jabFinal}` : '';
+                const frasaStatus = statusKerja ? ` dengan skema ${statusKerja}` : '';
+                const frasaLokasi = penempatanFinal ? ` di unit kerja ${penempatanFinal}` : '';
+
+                let kalimatPenutup = '';
+                if (rekom === 'DISARANKAN') {
+                    kalimatPenutup = `Kandidat dinilai siap berkontribusi secara efektif dan memenuhi kualifikasi peran yang dibutuhkan.`;
+                } else if (rekom === 'DIPERTIMBANGKAN') {
+                    kalimatPenutup = `Kandidat memiliki potensi dasar yang memadai, namun memerlukan program pendampingan awal atau kalibrasi penempatan sesuai kebutuhan unit.`;
+                } else {
+                    kalimatPenutup = `Kualifikasi maupun kesiapan kandidat saat ini dinilai belum memenuhi standar kompetensi yang dipersyaratkan pada posisi tersebut.`;
+                }
+
+                document.getElementById('konklusi').value =
+                    `Berdasarkan hasil penggalian menyeluruh panel pada tahap Interview Akhir, profil kompetensi teknis maupun kesiapan personal ${subjek} secara keseluruhan dinilai ${predikatAkhir}. Dengan mempertimbangkan kesesuaian kapabilitas dan kebutuhan organisasi, ${subjek} dinyatakan ${rekom}${frasaJab}${frasaStatus}${frasaLokasi}. ${kalimatPenutup}`;
+            }
+        }
+
+        ['jabatan_final', 'penempatan_final'].forEach(id => {
+            document.getElementById(id).addEventListener('input', () => updateNarasiOtomatis(false, false, false));
+        });
+        document.getElementById('narasi_technical').addEventListener('input', () => { editedTech = true; });
+        document.getElementById('narasi_penilaian_lainnya').addEventListener('input', () => { editedLain = true; });
+        document.getElementById('konklusi').addEventListener('input', () => { editedKonklusi = true; });
+
+        // ==============================================================
+        // 7. PANEL INTERVIEWER (2 ORANG DEFAULT, OPSIONAL 3 ORANG) + TTD
+        // ==============================================================
+        let jumlahInterviewer = 2;
+        const ttdState = {
+            1: { mode: 'draw', hasStroke: false, uploadB64: '' },
+            2: { mode: 'draw', hasStroke: false, uploadB64: '' },
+            3: { mode: 'draw', hasStroke: false, uploadB64: '' }
+        };
+
+        function setJumlahInterviewer(jml) {
+            jumlahInterviewer = jml;
+            document.getElementById('jumlah_interviewer').value = String(jml);
+
+            const b2 = document.getElementById('btnPanel2');
+            const b3 = document.getElementById('btnPanel3');
+            const card3 = document.getElementById('card_interviewer_3');
+
+            if (jml === 2) {
+                b2.className = 'px-3.5 py-1.5 rounded-xl text-[12px] font-bold bg-white text-apple-blue shadow-sm transition-all cursor-pointer';
+                b3.className = 'px-3.5 py-1.5 rounded-xl text-[12px] font-bold text-slate-600 hover:text-slate-900 transition-all cursor-pointer';
+                if (card3) card3.classList.add('hidden');
+            } else {
+                b3.className = 'px-3.5 py-1.5 rounded-xl text-[12px] font-bold bg-white text-apple-blue shadow-sm transition-all cursor-pointer';
+                b2.className = 'px-3.5 py-1.5 rounded-xl text-[12px] font-bold text-slate-600 hover:text-slate-900 transition-all cursor-pointer';
+                if (card3) {
+                    card3.classList.remove('hidden');
+                    requestAnimationFrame(() => resizeSingleCanvas(3));
+                }
+            }
+        }
+
+        function resizeSingleCanvas(idx) {
+            const canvas = document.getElementById(`sigCanvas_${idx}`);
+            if (!canvas) return;
+            const rect = canvas.getBoundingClientRect();
+            if (rect.width === 0 || rect.height === 0) return;
+            const ratio = Math.max(window.devicePixelRatio || 1, 1);
+            const prevData = ttdState[idx].hasStroke ? canvas.toDataURL() : null;
+            canvas.width = rect.width * ratio;
+            canvas.height = rect.height * ratio;
+            const ctx = canvas.getContext('2d');
+            ctx.scale(ratio, ratio);
+            ctx.lineWidth = 2.2;
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+            ctx.strokeStyle = '#0f172a';
+            if (prevData) {
+                const img = new Image();
+                img.onload = () => ctx.drawImage(img, 0, 0, rect.width, rect.height);
+                img.src = prevData;
+            }
+        }
+
+        function setupSingleCanvas(idx) {
+            const canvas = document.getElementById(`sigCanvas_${idx}`);
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let drawing = false;
+            resizeSingleCanvas(idx);
+
+            canvas.addEventListener('pointerdown', (e) => {
+                e.preventDefault();
+                canvas.setPointerCapture(e.pointerId);
+                drawing = true;
+                ttdState[idx].hasStroke = true;
+                document.getElementById(`sigPlaceholder_${idx}`).classList.add('hidden');
+                const rect = canvas.getBoundingClientRect();
+                ctx.beginPath();
+                ctx.moveTo(e.clientX - rect.left, e.clientY - rect.top);
+            });
+
+            canvas.addEventListener('pointermove', (e) => {
+                if (!drawing) return;
+                e.preventDefault();
+                const rect = canvas.getBoundingClientRect();
+                ctx.lineTo(e.clientX - rect.left, e.clientY - rect.top);
+                ctx.stroke();
+            });
+
+            const end = () => { drawing = false; };
+            canvas.addEventListener('pointerup', end);
+            canvas.addEventListener('pointercancel', end);
+        }
+
+        window.addEventListener('resize', () => {
+            resizeSingleCanvas(1);
+            resizeSingleCanvas(2);
+            if (jumlahInterviewer === 3) resizeSingleCanvas(3);
+        });
+
+        function switchTtdPanelMode(idx, mode) {
+            ttdState[idx].mode = mode;
+            const tDraw = document.getElementById(`tab_ttd_${idx}_draw`);
+            const tUp = document.getElementById(`tab_ttd_${idx}_upload`);
+            const pDraw = document.getElementById(`panel_ttd_${idx}_draw`);
+            const pUp = document.getElementById(`panel_ttd_${idx}_upload`);
+
+            if (mode === 'draw') {
+                tDraw.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-white text-apple-blue shadow-2xs cursor-pointer';
+                tUp.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-600 cursor-pointer';
+                pDraw.classList.remove('hidden');
+                pUp.classList.add('hidden');
+                resizeSingleCanvas(idx);
+            } else {
+                tUp.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-white text-apple-blue shadow-2xs cursor-pointer';
+                tDraw.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-600 cursor-pointer';
+                pUp.classList.remove('hidden');
+                pDraw.classList.add('hidden');
+            }
+        }
+
+        function clearSigPanel(idx) {
+            const canvas = document.getElementById(`sigCanvas_${idx}`);
+            if (!canvas) return;
+            canvas.getContext('2d').clearRect(0, 0, canvas.width, canvas.height);
+            ttdState[idx].hasStroke = false;
+            document.getElementById(`sigPlaceholder_${idx}`).classList.remove('hidden');
+        }
+
+        function handleUploadTtdPanel(idx, inputEl) {
+            const file = inputEl.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                ttdState[idx].uploadB64 = ev.target.result;
+                document.getElementById(`upPreview_${idx}`).src = ev.target.result;
+                document.getElementById(`upPreview_${idx}`).classList.remove('hidden');
+                document.getElementById(`upPlaceholder_${idx}`).classList.add('hidden');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function getSignatureBase64ByIdx(idx) {
+            if (ttdState[idx].mode === 'draw') {
+                if (!ttdState[idx].hasStroke) return '';
+                return document.getElementById(`sigCanvas_${idx}`).toDataURL('image/png').split(',')[1];
+            }
+            return ttdState[idx].uploadB64 ? ttdState[idx].uploadB64.split(',')[1] : '';
+        }
+
+        // ==============================================================
+        // 8. INISIALISASI & SUBMIT FORM
+        // ==============================================================
+        async function generateFinalID() {
+            const el = document.getElementById('id_wawancara_akhir');
+            el.value = 'Memuat...';
+            try {
+                const res = await fetch(`${scriptURL}?action=getLatestID`);
+                const json = await res.json();
+                el.value = json.status === 'success' ? json.nextID : 'FIN-OFFLINE';
+            } catch {
+                el.value = 'FIN-OFFLINE';
+            }
+        }
+
+        function setDefaultTanggalInterview() {
+            const tglEl = document.getElementById('tanggal_interview');
+            if (tglEl && !tglEl.value) {
+                const now = new Date();
+                const yyyy = now.getFullYear();
+                const mm = String(now.getMonth() + 1).padStart(2, '0');
+                const dd = String(now.getDate()).padStart(2, '0');
+                tglEl.value = `${yyyy}-${mm}-${dd}`;
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            setupSingleCanvas(1);
+            setupSingleCanvas(2);
+            setupSingleCanvas(3);
+            setJumlahInterviewer(2);
+            renderIndikatorLainnya();
+            setDefaultTanggalInterview();
+            generateFinalID();
+            muatSemuaKandidatDropdown(false);
+        });
+
+        document.getElementById('evaluasiAkhirForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            if (modeDataDiri === 'eksisting') {
+                if (!selectedKandidatObj || !document.getElementById('nama').value) {
+                    alert('Silakan pilih nama kandidat dari dropdown terlebih dahulu.');
+                    document.getElementById('searchDropdownKandidat').focus();
+                    return;
+                }
+            } else {
+                syncDataBaruKeHidden();
+                const wajibBaru = [
+                    { id: 'baru_nama_program', label: 'Nama Program Rekrutmen' },
+                    { id: 'baru_posisi_lamaran', label: 'Posisi Lamaran' },
+                    { id: 'baru_status_kerja', label: 'Status Hubungan Kerja' },
+                    { id: 'baru_nik', label: 'NIK' },
+                    { id: 'baru_nama', label: 'Nama Lengkap Sesuai KTP' },
+                    { id: 'baru_jenis_kelamin', label: 'Jenis Kelamin' },
+                    { id: 'baru_tanggal_lahir', label: 'Tanggal Lahir' },
+                    { id: 'baru_domisili', label: 'Domisili' },
+                    { id: 'baru_no_hp', label: 'No. HP / WhatsApp Aktif' },
+                    { id: 'baru_pendidikan', label: 'Pendidikan' },
+                    { id: 'baru_institusi', label: 'Institusi' },
+                    { id: 'baru_jurusan', label: 'Jurusan / Program Studi' }
+                ];
+                for (const item of wajibBaru) {
+                    if (!document.getElementById(item.id).value.trim()) {
+                        alert(`Kolom "${item.label}" pada Data Diri wajib diisi.`);
+                        document.getElementById(item.id).focus();
+                        return;
+                    }
+                }
+                if (document.getElementById('baru_nik').value.length !== 16) {
+                    alert('NIK harus terdiri dari tepat 16 digit angka.');
+                    document.getElementById('baru_nik').focus();
+                    return;
+                }
+            }
+
+            if (!document.getElementById('level_jabatan_technical').value) {
+                alert('Silakan pilih Level Jabatan (Staff / Officer / Manager / Group Head / Pejabat Eksekutif) terlebih dahulu.');
+                return;
+            }
+
+            if (!document.getElementById('kategori_sasaran_jabatan').value) {
+                alert('Silakan pilih Bidang Jabatan (Business / Business Support / Layanan) terlebih dahulu.');
+                return;
+            }
+
+            const ttd1 = getSignatureBase64ByIdx(1);
+            const ttd2 = getSignatureBase64ByIdx(2);
+            if (!ttd1 || !ttd2) {
+                alert('Tanda tangan Interviewer 1 dan Interviewer 2 wajib diisi.');
+                return;
+            }
+
+            const btn = e.target.querySelector('.btn-submit');
+            btn.disabled = true;
+            btn.textContent = 'Menyimpan Data Interview Akhir...';
+
+            try {
+                const idRes = await fetch(`${scriptURL}?action=getLatestID`);
+                const idJson = await idRes.json();
+                if (idJson.status === 'success') {
+                    document.getElementById('id_wawancara_akhir').value = idJson.nextID;
+                }
+
+                const formData = new FormData(e.target);
+                const payload = Object.fromEntries(formData.entries());
+
+                if (modeDataDiri === 'baru') {
+                    if (fotoBaruBase64) payload.foto_baru_base64 = fotoBaruBase64.split(',')[1];
+                    if (ktpBaruBase64) payload.ktp_baru_base64 = ktpBaruBase64.split(',')[1];
+                }
+                if (dokumentasiInterviewBase64) {
+                    payload.dokumentasi_interview_base64 = dokumentasiInterviewBase64.split(',')[1];
+                }
+
+                payload.ttd_1_base64 = ttd1;
+                payload.ttd_2_base64 = ttd2;
+                if (jumlahInterviewer === 3) {
+                    payload.ttd_3_base64 = getSignatureBase64ByIdx(3);
+                }
+
+                const res = await fetch(scriptURL, {
+                    method: 'POST',
+                    body: JSON.stringify(payload)
+                });
+                const result = await res.json();
+
+                if (result.status === 'success') {
+                    document.getElementById('modalSuksesDesc').innerHTML =
+                        `Hasil Interview Akhir untuk <b>${payload.nama}</b> berhasil disimpan.<br><br>No. Ref Akhir: <b>${result.id_wawancara_akhir}</b>`;
+                    document.getElementById('modalSukses').style.display = 'flex';
+
+                    e.target.reset();
+                    renderIndikatorTechnical();
+                    resetPilihanKandidat();
+                    setModeDataDiri('eksisting');
+                    setJumlahInterviewer(2);
+                    document.getElementById('dropdownListKandidat').classList.add('hidden');
+                    fotoBaruBase64 = '';
+                    ktpBaruBase64 = '';
+                    updateBaruNikCounter();
+                    document.getElementById('baru_imt_notif_card').classList.add('hidden');
+                    document.getElementById('preview_foto_baru').classList.add('hidden');
+                    document.getElementById('label_foto_baru').classList.remove('hidden');
+                    document.getElementById('preview_ktp_baru').classList.add('hidden');
+                    document.getElementById('label_ktp_baru').classList.remove('hidden');
+                    hapusDokumentasiInterview();
+                    editedTech = editedLain = editedKonklusi = false;
+                    clearSigPanel(1); clearSigPanel(2); clearSigPanel(3);
+                    setDefaultTanggalInterview();
+                    generateFinalID();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                } else {
+                    throw new Error(result.message);
+                }
+            } catch (err) {
+                alert('Gagal menyimpan data: ' + err.message);
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Simpan Hasil Interview Akhir';
+            }
+        });
+    </script>
+</body>
+</html>
